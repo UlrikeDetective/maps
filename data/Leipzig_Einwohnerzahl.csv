@@ -11,7 +11,9 @@ Stadtbezirk,11,Nordost,Schönefeld-Ost,9554,9059,9438,9912,10446
 Stadtbezirk,12,Nordost,Mockau-Süd,3999,4011,4430,4887,5048
 Stadtbezirk,13,Nordost,Mockau-Nord,10538,10305,11028,11243,12374
 Stadtbezirk,14,Nordost,Thekla,5777,5526,5716,5965,6138
-Stadtbezirk/Ortschaft,15,Nordost,Plaußig-Portitz,2714,2669,2612,2928,3698
+Stadtbezirk/Ortschaft,15,Nordost,Plaußig-Portitz,2714,2669,2612,2928,
+Stadtbezirk,16,Nordost,Portitz,,,,,3025
+Ortschaft,17,Nordost,Plaußig,,,,,673
 Stadtbezirk,20,Ost,Neustadt-Neuschönefeld,8774,9069,11561,13261,14147
 Stadtbezirk,21,Ost,Volkmarsdorf,7615,7694,10991,13275,14002
 Stadtbezirk,22,Ost,Anger-Crottendorf,9156,9443,11024,12293,12949
@@ -19,9 +21,7 @@ Stadtbezirk,23,Ost,Sellerhausen-Stünz,7765,7565,8700,9385,9727
 Stadtbezirk,24,Ost,Paunsdorf,14488,13635,14127,14485,15606
 Stadtbezirk,25,Ost,Heiterblick,4091,3941,3689,3662,3576
 Ortschaft,26,Ost,Mölkau,6100,5949,5971,5941,5893
-Teilortschaft,27,Ost,Engelsdorf,7918,8354,9337,9258,9319
-Teilortschaft,28,Ost,Baalsdorf,1535,1671,1792,1853,1813
-Teilortschaft,29,Ost,Althen-Kleinpösna,2125,2109,2146,2106,2213
+Ortschaft,27,Ost,Engelsdorf,11578,12134,13275,13217,13345
 Stadtbezirk,30,Südost,Reudnitz-Thonberg,15935,17206,20546,22717,23981
 Stadtbezirk,31,Südost,Stötteritz,13600,14278,16197,17744,18027
 Stadtbezirk,32,Südost,Probstheida,5734,5722,6315,6695,7079
@@ -51,7 +51,9 @@ Stadtbezirk,71,Alt-West,Altlindenau,12199,12632,16216,18599,19172
 Stadtbezirk,72,Alt-West,Neulindenau,5178,5565,6690,7072,8526
 Stadtbezirk,73,Alt-West,Leutzsch,8439,8752,10028,10450,11490
 Ortschaft,74,Alt-West,Böhlitz-Ehrenberg,9592,9847,10176,10191,10136
-Ortschaften,75,Alt-West,Burghausen-Rückmarsdorf,4707,4716,4802,4767,4841
+Ortschaften,75,Alt-West,Burghausen-Rückmarsdorf,4707,4716,4802,4767,
+Ortschaft,76,Alt-West,Burghausen,,,,,1560
+Ortschaft,77,Alt-West,Rückmarsdorf,,,,,3281
 Stadtbezirk,80,Nordwest,Möckern,12067,12357,13877,16591,17913
 Stadtbezirk,81,Nordwest,Wahren,5792,5940,6745,7247,7707
 Ortschaft,82,Nordwest,Lützschena-Stahmeln,4095,3982,3944,4212,4224
