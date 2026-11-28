@@ -1,0 +1,885 @@
+city,country,population_2026,population_2025
+Shanghai,China,24722254,24253514
+Delhi,India,23390383,22838578
+Kinshasa,DR Congo,21852144,20786403
+Mumbai,India,21782818,21538707
+Beijing,China,21571693,21136535
+Karachi,Pakistan,21243390,20420106
+Shenzhen,China,20622629,20092959
+Guangzhou,China,18515410,18112295
+Chengdu,China,15831571,15454369
+Istanbul,Turkey,15791519,15746497
+Bengaluru,India,15565994,14953029
+Kolkata,India,15440671,15344402
+Lagos,Nigeria,14881845,14521398
+Lahore,Pakistan,14062745,13700631
+Moscow,Russia,13399945,13274285
+Chennai,India,13109989,12751904
+Jakarta,Indonesia,12545537,12338082
+Tianjin,China,12361093,12142978
+Johannesburg,South Africa,12043175,11705483
+Sao Paulo,Brazil,12005878,11904961
+Lima,Peru,12003443,11788423
+Hyderabad,India,11868136,11528421
+Dhaka,Bangladesh,11864975,11451569
+Wuhan,China,11746708,11538070
+Dongguan,China,11485606,11178817
+Chongqing,China,10933060,10707687
+Xi'an,China,10738037,10513854
+Hangzhou,China,10697657,10454053
+Foshan,China,10673812,10401928
+Ahmedabad,India,10588126,10234135
+Ho Chi Minh City,Vietnam,10545905,10308647
+Tokyo,Japan,10316210,10216685
+Cairo,Egypt,10119520,10012395
+Tehran,Iran,9882527,9756672
+Surat,India,9580601,9122110
+Hanoi,Vietnam,9406046,9199762
+Seoul,South Korea,9217913,9278296
+London,United Kingdom,9188200,9138835
+Mexico City,Mexico,9020812,8991050
+Nanjing,China,8562383,8388622
+New York,United States,8546038,8584629
+Luanda,Angola,8473127,8330309
+Baghdad,Iraq,8001223,7828504
+Bogota,Colombia,7945996,7942867
+Pune,India,7888467,7658141
+Shenyang,China,7701267,7588782
+Riyadh,Saudi Arabia,7623986,7442772
+Zhengzhou,China,7487991,7316828
+Qingdao,China,7080465,6927934
+Suzhou,China,6911912,6742076
+Rio de Janeiro,Brazil,6772868,6730729
+Changsha,China,6494068,6350099
+Jinan,China,6436275,6304923
+Kunming,China,6061121,5929791
+Abidjan,Ivory Coast,6038204,5880497
+Ankara,Turkey,5956929,5910306
+Hefei,China,5930446,5784701
+Shijiazhuang,China,5869423,5739592
+Dar es Salaam,Tanzania,5855189,5733588
+Harbin,China,5760502,5674234
+Saint Petersburg,Russia,5708625,5652922
+Nairobi,Kenya,5603502,5412741
+Alexandria,Egypt,5521580,5468041
+Dalian,China,5521027,5419835
+Xiamen,China,5471952,5329502
+Nanning,China,5320113,5197211
+Sanaa,Yemen,5250784,4994700
+Bangkok,Thailand,5186582,5237898
+Bamako,Mali,5163564,4911734
+Changchun,China,5110411,5018235
+Ghaziabad,India,5029611,4784314
+Sydney,Australia,4976762,4921141
+Cape Town,South Africa,4974327,4852662
+Kano,Nigeria,4929508,4835371
+Kabul,Afghanistan,4929104,4846687
+Melbourne,Australia,4928443,4859862
+Taiyuan,China,4831308,4743369
+Giza,Egypt,4612174,4560246
+Guiyang,China,4588310,4493804
+Wuxi,China,4582705,4478418
+Jaipur,India,4575390,4452971
+Yangon,Myanmar,4556371,4570475
+Izmir,Turkey,4546894,4519988
+Zhongshan,China,4541011,4424488
+Kumasi,Ghana,4529118,4308231
+Urumqi,China,4385217,4294774
+Ningbo,China,4320326,4222139
+Kozhikode,India,4294121,4084694
+Fuzhou,China,4269451,4178452
+Lucknow,India,4266929,4158755
+Shantou,China,4249275,4180879
+Singapore,Singapore,4247430,4204520
+Addis Ababa,Ethiopia,4229569,4133985
+Bekasi,Indonesia,4221996,4068548
+Kochi,India,4143068,3962043
+Aleppo,Syria,4105521,3985050
+New Taipei,Taiwan,4056148,4051572
+Nanchang,China,4027247,3942535
+Yokohama,Japan,3962266,3930854
+Faisalabad,Pakistan,3959398,3868180
+Thrissur,India,3940307,3748135
+Rawalpindi,Pakistan,3900989,3710735
+Depok,Indonesia,3869259,3680553
+Los Angeles,United States,3863148,3869089
+Thanh Hoa,Vietnam,3817771,3791872
+Jeddah,Saudi Arabia,3812058,3787027
+Coimbatore,India,3779472,3638494
+Dubai,United Arab Emirates,3776252,3592082
+Berlin,Germany,3775697,3730207
+Indore,India,3754331,3619636
+Douala,Cameroon,3747138,3681007
+Changzhou,China,3711170,3623861
+Yaounde,Cameroon,3674849,3604983
+Nghe An,Vietnam,3653651,3605215
+Dong Nai,Vietnam,3612068,3533565
+Malappuram,India,3596910,3421487
+Tangerang,Indonesia,3571253,3421391
+Thiruvananthapuram,India,3556039,3382609
+Madrid,Spain,3543630,3506730
+Mashhad,Iran,3532584,3475462
+Chittagong,Bangladesh,3504932,3434214
+Nantong,China,3474235,3393129
+Kannur,India,3473967,3304540
+Binh Duong,Vietnam,3427548,3262542
+Huizhou,China,3412671,3327244
+Toronto,Canada,3358275,3271830
+Lanzhou,China,3354151,3297222
+Surabaya,Indonesia,3321922,3284077
+Mbuji-Mayi,DR Congo,3319877,3171453
+Bursa,Turkey,3315749,3276957
+Mogadishu,Somalia,3307421,3146116
+Durban,South Africa,3303046,3265774
+Pretoria,South Africa,3296921,3162207
+Kanpur,India,3257269,3233656
+Xuzhou,China,3247552,3180552
+Tashkent,Uzbekistan,3235262,3112800
+Busan,South Korea,3233150,3252178
+Linyi,China,3211011,3133149
+Abu Dhabi,United Arab Emirates,3210297,3085851
+Casablanca,Morocco,3190406,3204191
+Nagpur,India,3173278,3123049
+Buenos Aires,Argentina,3167079,3149019
+Lubumbashi,DR Congo,3165454,3038185
+Ouagadougou,Burkina Faso,3149586,3032380
+Amman,Jordan,3140757,2987580
+Athens,Greece,3134884,3137137
+Zibo,China,3125463,3062938
+Brasilia,Brazil,3043900,2996899
+Wenzhou,China,3030849,2956044
+Incheon,South Korea,3012841,3001504
+Kiev,Ukraine,2995010,2984275
+Quezon City,Philippines,2967838,2964940
+Algiers,Algeria,2961324,2924508
+Accra,Ghana,2951532,2886847
+Omdurman,Sudan,2900425,2828836
+Guayaquil,Ecuador,2900375,2876945
+Taichung,Taiwan,2878117,2869346
+Tangshan,China,2841172,2792638
+Osaka,Japan,2828297,2815506
+Antalya,Turkey,2816601,2768949
+Gujranwala,Pakistan,2793969,2696312
+Bhopal,India,2773892,2703468
+Bandung,Indonesia,2769370,2744336
+Lome,Togo,2766121,2655000
+Mecca,Saudi Arabia,2763316,2663595
+Rome,Italy,2746472,2746984
+Chicago,United States,2727758,2731585
+Haikou,China,2727405,2664377
+Patna,India,2716691,2666096
+Hohhot,China,2715016,2658080
+Kaohsiung,Taiwan,2713913,2722648
+Shaoxing,China,2713087,2649753
+Yantai,China,2684197,2622145
+Gazipur,Bangladesh,2677715,2677715
+Agra,India,2676236,2602525
+Maracaibo,Venezuela,2637705,2580532
+Fortaleza,Brazil,2609729,2578483
+Nakhon Ratchasima,Thailand,2599753,2606076
+Salvador,Brazil,2593321,2564204
+Zhuhai,China,2574666,2513403
+Antananarivo,Madagascar,2567094,2469059
+Phnom Penh,Cambodia,2542893,2492403
+Medellin,Colombia,2526795,2528343
+Pyongyang,North Korea,2521785,2521785
+Luoyang,China,2521653,2473155
+Visakhapatnam,India,2514213,2452150
+Liuzhou,China,2508650,2458015
+Vijayawada,India,2501222,2414902
+Brisbane,Australia,2484138,2444890
+Northwest,Somalia,2475421,2354694
+Nashik,India,2464374,2390569
+Vadodara,India,2461877,2412989
+Belo Horizonte,Brazil,2434975,2415872
+Nagoya,Japan,2434621,2417239
+Taipei,Taiwan,2431249,2460879
+Houston,United States,2419191,2397315
+Multan,Pakistan,2409602,2343040
+Handan,China,2408684,2356426
+Monrovia,Liberia,2396360,2285521
+Lusaka,Zambia,2393400,2346781
+Yangzhou,China,2389666,2335931
+Baku,Azerbaijan,2389227,2370264
+Petaling,Malaysia,2389126,2374518
+Taoyuan,Taiwan,2374056,2356286
+Konya,Turkey,2372305,2351070
+Kollam,India,2351284,2236611
+Daegu,South Korea,2345915,2356590
+Manaus,Brazil,2341723,2303732
+Medan,Indonesia,2330213,2314947
+Baotou,China,2323692,2287096
+Brazzaville,Republic of the Congo,2323299,2259897
+Sanliurfa,Turkey,2306588,2271906
+Adana,Turkey,2295419,2287939
+Weifang,China,2287356,2239197
+Raipur,India,2284211,2178680
+Khartoum,Sudan,2274979,2215389
+Rajkot,India,2270259,2197277
+Cali,Colombia,2269983,2277296
+Sharjah,United Arab Emirates,2267755,2157155
+Gaziantep,Turkey,2242869,2217978
+Caracas,Venezuela,2223474,2203550
+Perth,Australia,2218366,2183445
+Baoding,China,2214667,2168954
+Semarang,Indonesia,2209539,2158523
+Tijuana,Mexico,2207854,2136063
+Kocaeli,Turkey,2205628,2167487
+Isfahan,Iran,2196430,2171696
+Conakry,Guinea,2195947,2145443
+Faridabad,India,2191312,2128244
+Almaty,Kazakhstan,2185094,2177335
+Hai Phong City,Vietnam,2174190,2152756
+Bucharest,Romania,2117843,2124150
+Kuala Lumpur,Malaysia,2111536,2089402
+Huai'an,China,2110834,2059797
+Ibadan,Nigeria,2098855,2052530
+Ganzhou,China,2086733,2035299
+Jiangmen,China,2086560,2038043
+Kigali,Rwanda,2075215,1987379
+Sapporo,Japan,2066420,2050617
+Paris,France,2059821,2074370
+Abuja Municipal Area Council,Nigeria,2057985,1960070
+Abuja,Nigeria,2057985,1960070
+Batam,Indonesia,2043042,1943402
+Tiruppur,India,2039037,1939592
+Hai Duong,Vietnam,2035389,2014297
+Makassar,Indonesia,2022830,1970634
+Hyderabad,Pakistan,2022586,1988236
+Ludhiana,India,2016311,1987016
+Bac Giang,Vietnam,2002351,1972725
+Mersin,Turkey,2002110,1978050
+Minsk,Belarus,1991934,1996730
+Datong,China,1987839,1958116
+Kunshan,China,1973206,1919698
+Madurai,India,1970639,1932124
+Dak Lak,Vietnam,1970582,1955787
+Davao,Philippines,1952063,1920646
+Montreal,Canada,1943903,1915366
+Zunyi,China,1932724,1889811
+Yinchuan,China,1928110,1883920
+Vienna,Austria,1925213,1925562
+Meerut,India,1922030,1883709
+Xiangyang,China,1920516,1881497
+Hamburg,Germany,1917879,1890020
+Thai Binh,Vietnam,1917525,1909265
+Gurgaon,India,1909771,1816630
+Manila,Philippines,1909418,1897288
+Kananga,DR Congo,1897178,1815482
+Palembang,Indonesia,1891525,1859609
+Long An,Vietnam,1891256,1860871
+Xining,China,1881962,1847831
+Peshawar,Pakistan,1874831,1885156
+Quito,Ecuador,1865632,1861978
+Warsaw,Poland,1863578,1862918
+Diyarbakir,Turkey,1863340,1848453
+Kampala,Uganda,1862258,1829705
+Varanasi,India,1858451,1826457
+La Matanza,Argentina,1858086,1852834
+Curitiba,Brazil,1852299,1830795
+Jining,China,1850655,1825555
+Tainan,Taiwan,1849281,1853960
+Ubon Ratchathani,Thailand,1847979,1851186
+Johor Bahru,Malaysia,1846586,1823144
+Aurangabad,India,1844391,1791607
+Wuhu,China,1834285,1794931
+Tien Giang,Vietnam,1831514,1821741
+Srinagar,India,1829225,1784722
+Leon,Mexico,1827805,1783920
+Putian,China,1821529,1774505
+Quetta,Pakistan,1818905,1730196
+Pekanbaru,Indonesia,1815161,1735106
+Caloocan City,Philippines,1814693,1792399
+Shiraz,Iran,1798531,1773754
+Valencia,Venezuela,1791449,1760466
+Mianyang,China,1790980,1750733
+Jamshedpur,India,1788266,1754143
+Fukuoka,Japan,1777644,1748970
+Daqing,China,1776920,1748105
+Benin City,Nigeria,1770251,1727596
+An Giang,Vietnam,1759727,1780228
+Khon Kaen,Thailand,1756308,1762415
+Denpasar,Indonesia,1755037,1669443
+Barcelona,Spain,1748128,1731649
+Kien Giang,Vietnam,1747867,1744302
+Nam Dinh,Vietnam,1747733,1752362
+Yiwu,China,1746582,1702382
+Qinhuangdao,China,1744875,1707429
+Jodhpur,India,1730911,1683217
+Taizhou,China,1729645,1688955
+Quanzhou,China,1725800,1683026
+Xingtai,China,1712952,1674252
+Zhuzhou,China,1711295,1677771
+Gia Lai,Vietnam,1707743,1678592
+Cixi,China,1705623,1664271
+Kota,India,1703199,1643981
+N'Djamena,Chad,1697201,1653332
+Jinjiang,China,1694964,1648495
+Tabriz,Iran,1694340,1680260
+Budapest,Hungary,1685165,1685209
+Ulaanbaatar,Mongolia,1682636,1636984
+Belgrade,Serbia,1681182,1681951
+Calgary,Canada,1678073,1612834
+Phoenix,United States,1677947,1665481
+Bac Ninh,Vietnam,1676677,1628787
+Ranchi,India,1655837,1613271
+Beirut,Lebanon,1650000,1650000
+Santa Cruz de la Sierra,Bolivia,1647330,1629055
+Novosibirsk,Russia,1640688,1637266
+Nouakchott,Mauritania,1637012,1570966
+Ecatepec de Morelos,Mexico,1636825,1637956
+Kawasaki,Japan,1634478,1618034
+Port-au-Prince,Haiti,1633591,1574790
+Nanyang,China,1632090,1594678
+Chiang Mai,Thailand,1630451,1630565
+Kobe,Japan,1628857,1611096
+Juarez,Mexico,1621517,1600877
+Chon Buri,Thailand,1619225,1607328
+Tai'an,China,1616764,1583402
+Puebla,Mexico,1611012,1599339
+Basra,Iraq,1609715,1573356
+Dammam,Saudi Arabia,1598850,1542800
+Mosul,Iraq,1598730,1566997
+Recife,Brazil,1598694,1588376
+Gwalior,India,1586309,1548331
+Pointe-Noire,Republic of the Congo,1586239,1521128
+Jilin,China,1585983,1573201
+Kisangani,DR Congo,1583825,1524374
+Shangrao,China,1583656,1543417
+Havana,Cuba,1583433,1664617
+Zhanjiang,China,1577776,1548265
+Phu Tho,Vietnam,1576568,1559930
+Port Harcourt Metro,Nigeria,1576535,1541126
+Jabalpur,India,1576233,1553602
+Jiangyin,China,1575170,1534534
+Khartoum North,Sudan,1573325,1535242
+San Antonio,United States,1572360,1548422
+Ulu Langat,Malaysia,1568081,1537798
+Philadelphia,United States,1567280,1574281
+Asansol,India,1563390,1539704
+Yekaterinburg,Russia,1560285,1548187
+Cordoba,Argentina,1558828,1543409
+Astana,Kazakhstan,1557758,1486846
+Yancheng,China,1556374,1522557
+Dong Thap,Vietnam,1554237,1560625
+Weihai,China,1554203,1518443
+Taizhou,China,1550745,1517008
+Buri Ram,Thailand,1549564,1555811
+Quang Nam,Vietnam,1549505,1541718
+Karaj,Iran,1549130,1553413
+Zaozhuang,China,1544258,1511862
+Saitama,Japan,1542972,1504115
+Guilin,China,1538844,1509244
+Auckland,New Zealand,1536416,1521398
+Kyoto,Japan,1534703,1522639
+Medina,Saudi Arabia,1533929,1502387
+Munich,Germany,1531842,1518364
+Anshan,China,1531601,1523057
+Samarinda,Indonesia,1526407,1451964
+Hatay,Turkey,1525593,1543780
+Udon Thani,Thailand,1524495,1532179
+Niamey,Niger,1523856,1476343
+Goiania,Brazil,1523855,1503256
+Allahabad,India,1521127,1498295
+Nakhon Si Thammarat,Thailand,1520118,1525598
+Matola,Mozambique,1519759,1455817
+Amritsar,India,1515021,1490287
+Tripoli,Libya,1506832,1480812
+Qom,Iran,1502321,1469083
+Harare,Zimbabwe,1494371,1493716
+Maoming,China,1491028,1460490
+Manisa,Turkey,1490486,1482900
+Bareilly,India,1490250,1449750
+Binh Dinh,Vietnam,1487235,1487190
+Zhangjiakou,China,1479923,1456500
+Mombasa,Kenya,1478607,1436577
+Heze,China,1475478,1445193
+Kayseri,Turkey,1470263,1461333
+Bay,Somalia,1470012,1398319
+Chandigarh,India,1468323,1433694
+Damascus,Syria,1461290,1459149
+Quang Ninh,Vietnam,1458801,1438163
+Chaozhou,China,1452592,1419495
+Jieyang,China,1452295,1417397
+Yichang,China,1452027,1424074
+Greater Muscat,Oman,1451287,1452750
+Aligarh,India,1448230,1404182
+Hiroshima,Japan,1447743,1403305
+Changshu,China,1447575,1411413
+Moradabad,India,1445424,1399218
+Prague,Czechia,1438705,1397880
+Awdal,Somalia,1434110,1364167
+Nanchong,China,1433721,1403843
+Daejeon,South Korea,1430621,1440098
+Si Sa Ket,Thailand,1429315,1435287
+Xinxiang,China,1427659,1401607
+Dhanbad,India,1423304,1406906
+Bukavu,DR Congo,1417332,1348208
+Qingyuan,China,1416880,1380330
+Songkhla,Thailand,1415421,1416893
+Thai Nguyen,Vietnam,1415283,1396164
+San Diego,United States,1410522,1406106
+Mayo-Kebbi-Est,Chad,1410147,1360402
+Belem,Brazil,1409651,1397315
+Kharkiv,Ukraine,1406355,1410033
+Porto Alegre,Brazil,1397153,1388794
+Samsun,Turkey,1395789,1389066
+Logone-Oriental,Chad,1390235,1354300
+Rosario,Argentina,1389856,1376696
+Son La,Vietnam,1385243,1364815
+Jiaxing,China,1383109,1350644
+Fuyang,China,1383005,1351139
+Bhubaneswar,India,1381168,1340823
+Lam Dong,Vietnam,1379374,1367279
+Milan,Italy,1370242,1366155
+Guarulhos,Brazil,1368784,1349100
+Mysore,India,1367944,1338852
+Togdheer,Somalia,1365711,1299104
+Samut Prakan,Thailand,1363410,1357989
+Huainan,China,1361846,1344141
+Saharanpur,India,1358665,1300580
+Tangier,Morocco,1353411,1313841
+Aden,Yemen,1351170,1301168
+Noida,India,1349105,1283308
+Hung Yen,Vietnam,1348243,1334165
+Bari,Somalia,1347688,1281961
+Da Nang City,Vietnam,1346940,1314283
+Xianyang,China,1345027,1319652
+Ahvaz,Iran,1344918,1327976
+Lilongwe,Malawi,1344144,1293621
+Kazan,Russia,1341141,1329825
+Surin,Thailand,1339850,1347652
+Dallas,United States,1336440,1329491
+Anyang,China,1336053,1311340
+Ha Tinh,Vietnam,1333990,1327448
+Kaifeng,China,1332913,1309728
+Zapopan,Mexico,1332076,1319354
+Shubra el-Kheima,Egypt,1331568,1312679
+Dublin,Ireland,1327053,1310798
+Nonthaburi,Thailand,1326991,1316529
+Tbilisi,Georgia,1326701,1306000
+Hengyang,China,1325705,1302276
+Dazhou,China,1325313,1293730
+Rizhao,China,1325199,1295529
+Guadalajara,Mexico,1323777,1333889
+Shymkent,Kazakhstan,1322619,1277633
+Mwanza,Tanzania,1320718,1262994
+Taguig City,Philippines,1312651,1255568
+Ben Tre,Vietnam,1311725,1308376
+Tiruchirappalli,India,1311095,1289545
+Bhilai,India,1307236,1289434
+Padang,Indonesia,1301164,1262179
+Adelaide,Australia,1299185,1288350
+Balikesir,Turkey,1296268,1286142
+Tangerang Selatan,Indonesia,1290322,1290322
+Shiliguri,India,1288056,1237396
+Luzhou,China,1286949,1260537
+Montevideo,Uruguay,1285414,1291234
+Khanh Hoa,Vietnam,1285319,1277430
+Edmonton,Canada,1284480,1238295
+Suqian,China,1280787,1247583
+Zhenjiang,China,1278222,1252487
+Yueyang,China,1277946,1252530
+Binh Thuan,Vietnam,1277521,1270740
+Barranquilla,Colombia,1275854,1279344
+Dushanbe,Tajikistan,1274774,1258687
+Roi Et,Thailand,1271250,1275887
+Vinh Phuc,Vietnam,1270550,1252764
+Can Tho City,Vietnam,1268975,1264090
+Ba Ria - Vung Tau,Vietnam,1267981,1250151
+Brussels,Belgium,1264392,1255795
+Touba Mosquee,Senegal,1262721,1213531
+Yibin,China,1261709,1234881
+Zhangjiagang,China,1255134,1221927
+Changde,China,1254536,1228900
+Huzhou,China,1251744,1223779
+Kaduna,Nigeria,1249777,1219662
+Baoji,China,1248457,1224998
+Tay Ninh,Vietnam,1246845,1235440
+Tekirdag,Turkey,1245788,1216122
+Lu'an,China,1244413,1215334
+Barquisimeto,Venezuela,1243395,1220082
+Pathum Thani,Thailand,1242738,1229696
+Quang Ngai,Vietnam,1242253,1240739
+Lower Shabelle,Somalia,1242154,1238776
+Chifeng,China,1240315,1215774
+Ouaddai,Chad,1237856,1207463
+Salem,India,1237581,1213127
+Tasikmalaya,Indonesia,1232273,1175332
+Suwon,South Korea,1229432,1226197
+Logone-Occidental,Chad,1229161,1197390
+Guwahati,India,1226141,1206497
+Klang,Malaysia,1223344,1198877
+Sendai,Japan,1222410,1200500
+Lianyungang,China,1221093,1196081
+Ottawa,Canada,1218903,1188114
+Krasnoyarsk,Russia,1218072,1211756
+Fushun,China,1215614,1217826
+Nyala,Sudan,1212545,1153408
+Jinhua,China,1211434,1183019
+Bishkek,Kyrgyzstan,1208292,1181213
+Changhua County,Taiwan,1207402,1216504
+Sofia,Bulgaria,1205833,1205690
+Campinas,Brazil,1201814,1187974
+Bandar Lampung,Indonesia,1201620,1177865
+Birmingham,United Kingdom,1199447,1191506
+Fez,Morocco,1197675,1190296
+Bengbu,China,1197039,1177150
+Shangqiu,China,1196775,1169166
+Yongin,South Korea,1194265,1172041
+Amsterdam,Netherlands,1193995,1182207
+Nizhny Novgorod,Russia,1191543,1198245
+Aydin,Turkey,1190588,1178201
+Hwaseong,South Korea,1189035,1131045
+Arequipa,Peru,1188831,1172646
+Ca Mau,Vietnam,1185829,1187061
+Jalandhar,India,1184875,1161116
+Yuyao,China,1183899,1155561
+Jerusalem,Israel,1181759,1135109
+Rui'an,China,1181327,1153228
+Tandjile,Chad,1180751,1150230
+Kirkuk,Iraq,1179748,1151566
+Changzhi,China,1177708,1156000
+Zhaoqing,China,1177389,1153793
+Doha,Qatar,1177142,1119732
+Chelyabinsk,Russia,1176482,1176770
+Tegucigalpa,Honduras,1176079,1161199
+Xinyang,China,1175268,1148531
+Liaocheng,China,1172346,1147026
+Krasnodar,Russia,1171347,1154885
+Kermanshah,Iran,1170300,1145741
+Ufa,Russia,1168899,1166098
+Bogor,Indonesia,1166120,1151302
+Islamabad,Pakistan,1162454,1144312
+Thua Thien - Hue,Vietnam,1158385,1154086
+Chiang Rai,Thailand,1156893,1159442
+Pingdingshan,China,1154625,1136516
+Panama City,Panama,1150444,1144619
+Samara,Russia,1149513,1154223
+Monterrey,Mexico,1147439,1146690
+Sakarya,Turkey,1146358,1128406
+Rostov-na-Donu,Russia,1145765,1143123
+Ciudad Guayana,Venezuela,1145236,1105320
+Ashgabat,Turkmenistan,1142396,1113214
+Toamasina,Madagascar,1140652,1085022
+Qujing,China,1138594,1111522
+Soc Trang,Vietnam,1138440,1146990
+Mandalay,Myanmar,1137220,1149791
+Sargodha,Pakistan,1133818,1078521
+Sakon Nakhon,Thailand,1133052,1135793
+Trujillo,Peru,1129355,1102337
+Oslo,Norway,1127502,1110887
+Mugla,Turkey,1125767,1103599
+Mudug,Somalia,1122067,1081070
+Mandoul,Chad,1120383,1091423
+Kahramanmaras,Turkey,1120094,1127078
+Warangal,India,1117784,1088772
+Zamboanga,Philippines,1116376,1090415
+Goyang,South Korea,1116116,1104024
+Nasarawa,Nigeria,1110822,1076811
+Jinzhou,China,1109015,1094425
+Van,Turkey,1108489,1113278
+Nan'an,China,1106923,1078585
+Puning,China,1104199,1076111
+Sao Luis,Brazil,1104099,1089215
+Tshikapa,DR Congo,1101036,1047338
+Ulsan,South Korea,1099092,1105065
+Omsk,Russia,1098258,1101367
+Chiba,Japan,1095991,1074822
+Cancun,Mexico,1094413,1057105
+Dongying,China,1092627,1070739
+Tengzhou,China,1091187,1065562
+Chaiyaphum,Thailand,1091126,1097462
+Panjin,China,1090457,1072118
+Yueqing,China,1089512,1066191
+Binh Phuoc,Vietnam,1089288,1075241
+Jiujiang,China,1088544,1066691
+Hawalli,Kuwait,1086569,1052408
+Dehra Dun,India,1085088,1054450
+Guigang,China,1084994,1057735
+Solapur,India,1083818,1074455
+Yerevan,Armenia,1083688,1084436
+Xiangtan,China,1083681,1066068
+Jambi,Indonesia,1082872,1033836
+Ar-Rayyan,Qatar,1079797,1027134
+Shiyan,China,1078127,1057591
+Gasabo,Rwanda,1074230,1021839
+Denizli,Turkey,1071858,1066602
+Surat Thani,Thailand,1070934,1069437
+Maputo,Mozambique,1067522,1068932
+Hamamatsu,Japan,1067358,1015302
+Niigata,Japan,1065410,1013449
+Wenling,China,1064904,1040906
+Managua,Nicaragua,1064326,1061245
+Dakar,Senegal,1063571,1055205
+Sialkot,Pakistan,1059380,1007714
+Nezahualcoyotl,Mexico,1053975,1057069
+Liuyang,China,1053117,1025307
+Suzhou,China,1051120,1029387
+Fort Worth,United States,1049355,1028117
+Moyen-Chari,Chad,1048927,1021814
+Port Elizabeth,South Africa,1047642,1035254
+Ifo,Nigeria,1047201,1013013
+Jingzhou,China,1046117,1030133
+Ninh Binh,Vietnam,1045500,1036257
+Erbil,Iraq,1042850,1020815
+Kitakyushu,Japan,1036944,1019943
+Yixing,China,1035678,1011377
+Marrakesh,Morocco,1032938,1023835
+Jacksonville,United States,1032061,1017689
+Cologne,Germany,1031939,1028273
+Chari-Baguirmi,Chad,1031832,1005161
+Hengshui,China,1030124,1006014
+Qiqihar,China,1028891,1028996
+Perm,Russia,1028128,1027518
+Langfang,China,1026427,1003104
+Ado-Odo/Ota,Nigeria,1024015,990585
+Vinh Long,Vietnam,1021452,1021643
+Merida,Mexico,1020794,1003580
+Bauchi,Nigeria,1019100,982835
+Kolwezi,DR Congo,1015129,978909
+Yulin,China,1013931,991202
+Tra Vinh,Vietnam,1013500,1012880
+Austin,United States,1011743,1002632
+Hadjer Lamis,Chad,1011198,985061
+Cartagena,Colombia,1010995,1011520
+Maceio,Brazil,1008806,994952
+Odessa,Ukraine,1007310,1008116
+Pizhou,China,1006556,980599
+Volgograd,Russia,1005584,1012219
+Stockholm,Sweden,1004498,1000026
+Cebu,Philippines,1003705,996047
+Chihuahua,Mexico,1003587,990176
+Santo Domingo,Dominican Republic,1001525,1008351
+Gombak,Malaysia,999678,989942
+Libreville,Gabon,997953,971517
+Firozabad,India,996429,963746
+Guntur,India,996039,970062
+Changwon,South Korea,994675,1000378
+Malang,Indonesia,990995,979351
+Homs,Syria,989436,970896
+Central Region,Singapore,989400,975290
+Nakhon Sawan,Thailand,986863,996709
+North-East Region,Singapore,985599,974650
+San Jose,United States,984378,989814
+Bahawalpur,Pakistan,983800,956374
+Charlotte,United States,982070,964784
+Mayo-Kebbi-Ouest,Chad,978896,966890
+Okayama,Japan,978231,930522
+Xuchang,China,977783,956553
+Campo Grande,Brazil,977305,962883
+Zhangzhou,China,975922,954150
+Saltillo,Mexico,973048,954041
+Puducherry,India,972939,947822
+Kumamoto,Japan,972195,928728
+Soshanguve,South Africa,971322,952833
+Sao Goncalo,Brazil,970217,960196
+Dezhou,China,969233,948256
+Narayanganj,Bangladesh,967951,967951
+Suining,China,966024,943246
+Cherthala,India,964763,917711
+Jiaozuo,China,964708,949712
+Malegaon,India,963915,931458
+Yangjiang,China,962285,945170
+Aguascalientes,Mexico,961885,944814
+Zigong,China,960978,945576
+Guera,Chad,960359,935536
+Ha Giang,Vietnam,959451,943732
+Sale,Morocco,956437,950752
+Dnepropetrovsk,Ukraine,956435,959438
+Kalasin,Thailand,956122,959855
+Hermosillo,Mexico,952790,935850
+Bo,Sierra Leone,951244,908762
+Farwaniya,Kuwait,951048,916809
+West Region,Singapore,950925,944490
+Chenzhou,China,949612,927991
+Bhiwandi,India,947629,931770
+Puyang,China,946565,926204
+Phetchabun,Thailand,946454,952625
+Luohe,China,945433,922485
+Bac Lieu,Vietnam,944515,939097
+Columbus,United States,944402,938396
+Oran,Algeria,942340,934022
+Huaibei,China,941507,923071
+Kinta,Malaysia,940702,931960
+Kenema,Sierra Leone,940607,904280
+Dodoma,Tanzania,934592,889011
+Quang Binh,Vietnam,932594,927192
+Blantyre,Malawi,932232,914614
+Balikpapan,Indonesia,931342,898727
+Xinzheng,China,931063,907143
+San Luis Potosi,Mexico,929701,915186
+Danyang,China,928260,905647
+Lubango,Angola,920395,905389
+Maha Sarakham,Thailand,920112,925980
+Mardin,Turkey,919553,907655
+Teresina,Brazil,917154,905692
+Carrefour,Haiti,916440,876571
+Guatemala City,Guatemala,914057,915219
+Nakhon Pathom,Thailand,910903,910759
+Joao Pessoa,Brazil,909771,897633
+Leshan,China,907524,890073
+Wadi Fira,Chad,906887,883445
+Ningxiang,China,906498,881928
+Kayamkulam,India,906006,861820
+Hoa Binh,Vietnam,905939,898350
+Nellore,India,905379,876689
+Muzaffarnagar,India,904997,869380
+Naples,Italy,904846,908082
+Ha Nam,Vietnam,904485,896914
+Indianapolis,United States,904128,901116
+Sanhe,China,902355,878647
+Nampula,Mozambique,901210,871021
+Fianarantsoa,Madagascar,900579,856657
+Culiacan,Mexico,900192,884203
+Queretaro,Mexico,899442,881089
+Rugao,China,898514,875742
+Lower Juba,Somalia,898128,854326
+Qinzhou,China,895901,875093
+Soacha,Colombia,895878,870077
+Marseille,France,895713,892477
+Orumiyeh,Iran,895630,878247
+El Alto,Bolivia,894833,890318
+Mahajanga,Madagascar,894588,850958
+Shaoguan,China,893450,878438
+Rotterdam,Netherlands,893315,888221
+Seongnam,South Korea,890939,896046
+The Hague,Netherlands,890068,882116
+Imphal,India,886470,843237
+Najaf,Iraq,885805,867171
+Zhuji,China,885542,865105
+Saratov,Russia,884967,886165
+Tyumen,Russia,883196,872077
+Yen Bai,Vietnam,882643,873566
+Cheongju,South Korea,882558,877959
+Abomey-calavi,Benin,880892,863589
+Phu Yen,Vietnam,880556,879468
+Zhumadian,China,879030,858245
+Donetsk,Ukraine,878479,884214
+Sool,Somalia,877835,835023
+Ma'anshan,China,876044,860805
+Duque de Caxias,Brazil,874059,866225
+Fuqing,China,872088,850869
+Cagayan de Oro,Philippines,871916,851969
+Mexicali,Mexico,871857,868886
+Toliara,Madagascar,871417,828917
+Thoothukkudi,India,871416,828917
+Batha,Chad,871343,848821
+Maiduguri,Nigeria,870475,849941
+Winnipeg,Canada,870032,850260
+Tirupati,India,867134,831477
+Bozhou,China,866901,847512
+Haining,China,865999,847129
+Bangui,Central African Republic,865084,854548
+Xintai,China,865020,849970
+Bikaner,India,864701,847915
+Huambo,Angola,863635,849964
+Cangzhou,China,862758,845532
+Leeds,United Kingdom,860894,853005
+Sakai,Japan,860573,854739
+Pasig,Philippines,860541,850396
+Yiyang,China,859991,843061
+Turin,Italy,858756,856745
+Mudanjiang,China,858142,849821
+Tianshui,China,855539,838432
+Laiwu,China,851698,836655
+Sao Bernardo do Campo,Brazil,851501,841154
+Zoucheng,China,851319,835422
+Xiaogan,China,850542,832527
+Valencia,Spain,850475,840792
+Western Area Rural,Sierra Leone,850225,808759
+Port Harcourt,Nigeria,848279,829227
+Morelia,Mexico,847289,828994
+Huludao,China,845196,831703
+Valenzuela,Philippines,842975,819808
+Annaba,Algeria,842913,801804
+Karbala,Iraq,842600,824979
+Santo Domingo Este,Dominican Republic,842570,885769
+Nova Iguacu,Brazil,840120,843220
+Benghazi,Libya,837509,824899
+Xiantao,China,836056,822072
+Tuyen Quang,Vietnam,829734,823163
+Ratchaburi,Thailand,828345,831023
+Amravati,India,826785,813385
+Tamale,Ghana,826457,786150
+Benxi,China,825423,822556
+Lao Cai,Vietnam,824254,810145
+Narathiwat,Thailand,821277,819181
+Bucheon,South Korea,820550,822636
+Cotonou,Benin,820199,809328
+Liaoyang,China,819706,810506
+Gorakhpur,India,819161,810225
+Phra Nakhon Si Ayutthaya,Thailand,818496,818436
+Lang Son,Vietnam,818001,812707
+Santiago,Dominican Republic,817130,805540
+Phitsanulok,Thailand,815655,822343
+Zanzibar,Tanzania,815650,787795
+Krakow,Poland,814595,811787
+Kurnool,India,812749,785179
+San Francisco,United States,812530,826079
+Port Said,Egypt,811334,804753
+Kanchanaburi,Thailand,811072,812501
+Zarqa,Jordan,811032,793209
+Middle Shabelle,Somalia,810060,780185
+Nakuru,Kenya,809825,770329
+Erode,India,808182,784960
+Suphan Buri,Thailand,807675,812738
+Belgaum,India,807428,792505
+Djibouti,Djibouti,806174,786712
+Sagamihara,Japan,804396,790673
+Gaza,Palestine,801829,780795
+Brampton,Canada,801732,777759
+Cilegon,Indonesia,801473,762385
+Sulaymaniyah,Iraq,800636,783950
+Thessaloniki,Greece,800279,800701
+Kathmandu,Nepal,799560,811750
+Uige,Angola,797037,785068
+Ningi,Nigeria,796827,768467
+Hempstead,United States,796269,795734
+Cuttack,India,796035,786405
+Bissau,Guinea-Bissau,795519,762610
+Nanded,India,795171,775908
+Natal,Brazil,794236,784249
+La Plata,Argentina,793393,783894
+Seattle,United States,792909,784777
+Cucuta,Colombia,792180,793211
+Dandong,China,791551,784456
+Shizuoka,Japan,790713,773592
+Gusau,Nigeria,788471,760584
+Santo Andre,Brazil,787336,782048
+Beira,Mozambique,787007,762511
+Namyangju,South Korea,785876,770135
+Rayong,Thailand,785287,776748
+Asmara,Eritrea,783135,763888
+Dala,Nigeria,779914,756036
+Pingtung County,Taiwan,777632,783414
+Mangalore,India,775950,764745
+Lac,Chad,773823,753821
+Uberlandia,Brazil,773113,761835
+Sorocaba,Brazil,772636,762172
+Gulbarga,India,770352,752612
+Bandar-e Abas,Iran,769280,740675
+Frankfurt am Main,Germany,768993,762479
+Mississauga,Canada,768794,764597
+Rangpur,Bangladesh,767808,752550
+Rasht,Iran,767757,758493
+Bhavnagar,India,767083,755114
+Naucalpan de Juarez,Mexico,766781,768346
+Mathura,India,766748,740715
+Osasco,Brazil,766039,759524
+Nansana,Uganda,765307,727982
+Pontianak,Indonesia,764605,749427
+Chimalhuacan,Mexico,764059,753565
+Antsiranana,Madagascar,762066,724899
+Reynosa,Mexico,761114,749053
+Kagoshima,Japan,759762,729048
+San Pedro Sula,Honduras,759021,739236
+Afyonkarahisar,Turkey,758932,754550
+Bujumbura,Burundi,758892,744352
+La Paz,Bolivia,757431,757431
+Kottayam,India,756408,719518
+Zagreb,Croatia,755938,758163
+Hofuf,Saudi Arabia,754103,747902
+Cheonan,South Korea,751921,739824
+Vancouver,Canada,751644,740454
+Goma,DR Congo,750627,714018
