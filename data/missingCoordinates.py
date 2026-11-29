@@ -1,46 +1,72 @@
-import time
+import os
+import numpy as np
 import pandas as pd
 from geopy.extra.rate_limiter import RateLimiter
 from geopy.geocoders import Nominatim
 
-# 1. Load the dataset
-df = pd.read_csv("worldpopulationreview.csv")
+INPUT_FILE = "worldpopulationreview.csv"
+OUTPUT_FILE = "worldpopulationreview_updated.csv"
 
-# 2. Fix the malformed longitude for Bursa (row 129) and convert to float
-df["longitude"] = (
-    df["longitude"]
-    .astype(str)
-    .str.replace(r"-\s+", "", regex=True)
-    .astype(float)
+# 1. Resume from existing output file if available, otherwise load original
+if os.path.exists(OUTPUT_FILE):
+  print(f"Resuming from existing {OUTPUT_FILE}...")
+  df = pd.read_csv(OUTPUT_FILE)
+else:
+  df = pd.read_csv(INPUT_FILE)
+  # Fix the malformed longitude for Bursa (row 129) and convert to float
+  df["longitude"] = (
+      df["longitude"]
+      .astype(str)
+      .str.replace(r"-\s+", "", regex=True)
+      .replace("nan", np.nan)
+      .astype(float)
+  )
+
+# Ensure both columns are strictly float64
+df["latitude"] = pd.to_numeric(df["latitude"], errors="coerce")
+df["longitude"] = pd.to_numeric(df["longitude"], errors="coerce")
+
+# 2. Initialize geocoder with rate limiting
+geolocator = Nominatim(user_agent="city_coords_filler", timeout=10)
+geocode = RateLimiter(
+    geolocator.geocode, min_delay_seconds=1.1, max_retries=2, error_wait_seconds=2.0
 )
 
-# 3. Initialize geocoder with a 1-second delay to respect Nominatim rate limits
-geolocator = Nominatim(user_agent="city_coords_filler")
-geocode = RateLimiter(geolocator.geocode, min_delay_seconds=1.1)
 
+def fetch_coords(city, country):
+  # Clean suffixes like " Metro" if exact query fails
+  queries = [f"{city}, {country}"]
+  if city.endswith(" Metro"):
+    queries.append(f"{city.replace(' Metro', '')}, {country}")
 
-# 4. Fill missing coordinates
-def get_coords(row):
-    if pd.notnull(row["latitude"]) and pd.notnull(row["longitude"]):
-        return row["latitude"], row["longitude"]
-
-    query = f"{row['city']}, {row['country']}"
+  for query in queries:
     try:
-        location = geocode(query)
-        if location:
-            return round(location.latitude, 4), round(location.longitude, 4)
+      location = geocode(query)
+      if location:
+        return round(float(location.latitude), 4), round(
+            float(location.longitude), 4
+        )
     except Exception as e:
-        print(f"Error geocoding {query}: {e}")
-    return None, None
+      print(f"Error geocoding {query}: {e}")
+  return np.nan, np.nan
 
 
-# Apply to missing rows (takes ~12-13 minutes for 706 rows due to 1s rate limit)
-missing_mask = df["latitude"].isnull() | df["longitude"].isnull()
-results = df[missing_mask].apply(get_coords, axis=1)
+# 3. Iterate over missing rows and save checkpoints every 25 rows
+missing_indices = df[df["latitude"].isnull() | df["longitude"].isnull()].index
+total_missing = len(missing_indices)
+print(f"Rows remaining to geocode: {total_missing}")
 
-df.loc[missing_mask, "latitude"] = [res[0] for res in results]
-df.loc[missing_mask, "longitude"] = [res[1] for res in results]
+for count, idx in enumerate(missing_indices, start=1):
+  city = df.at[idx, "city"]
+  country = df.at[idx, "country"]
 
-# 5. Save the updated CSV
-df.to_csv("worldpopulationreview_updated.csv", index=False)
-print("Done! Remaining missing values:\n", df.isnull().sum())
+  lat, lon = fetch_coords(city, country)
+  df.at[idx, "latitude"] = lat
+  df.at[idx, "longitude"] = lon
+
+  if count % 25 == 0 or count == total_missing:
+    df.to_csv(OUTPUT_FILE, index=False)
+    print(f"[{count}/{total_missing}] Saved progress (latest: {city}, {country} -> {lat}, {lon})")
+
+print("\nFinished! Remaining missing values:")
+print(df.isnull().sum())
