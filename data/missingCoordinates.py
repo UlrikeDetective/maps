@@ -4,8 +4,8 @@ import pandas as pd
 from geopy.extra.rate_limiter import RateLimiter
 from geopy.geocoders import Nominatim
 
-INPUT_FILE = "worldpopulationreview.csv"
-OUTPUT_FILE = "worldpopulationreview_updated.csv"
+INPUT_FILE = "deutsche_staedte_2024.csv"
+OUTPUT_FILE = "deutsche_staedte_2024_updated.csv"
 
 # 1. Resume from existing output file if available, otherwise load original
 if os.path.exists(OUTPUT_FILE):
