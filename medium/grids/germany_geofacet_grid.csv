@@ -1,0 +1,17 @@
+row,col,code,name,name_de
+1,2,01,Schleswig-Holstein,Schleswig-Holstein
+1,4,13,Mecklenburg-Vorpommern,Mecklenburg-Vorpommern
+2,1,04,Bremen,Bremen
+2,2,02,Hamburg,Hamburg
+2,4,12,Brandenburg,Brandenburg
+3,1,03,Lower Saxony,Niedersachsen
+3,3,15,Saxony-Anhalt,Sachsen-Anhalt
+3,4,11,Berlin,Berlin
+4,1,05,North Rhine-Westphalia,Nordrhein-Westfalen
+4,2,06,Hesse,Hessen
+4,3,16,Thuringia,Thüringen
+4,4,14,Saxony,Sachsen
+5,1,07,Rhineland-Palatinate,Rheinland-Pfalz
+5,3,09,Bavaria,Bayern
+6,1,10,Saarland,Saarland
+6,2,08,Baden-Württemberg,Baden-Württemberg
