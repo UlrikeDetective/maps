@@ -1,0 +1,49 @@
+---
+title: "geo_facet_grid"
+format: html
+editor: visual
+---
+
+## Geofacet Grid
+
+```{r}
+# install.packages("geofacet")
+library(geofacet)
+library(ggplot2)
+```
+
+### grids
+
+```{r}
+leipzig_sbb <- data.frame(
+  row = c(1, 1, 1, 2, 2, 2, 3, 3, 3, 3),
+  col = c(2, 3, 4, 2, 3, 4, 3, 4, 1, 2),
+  code = c("08", "09", "01", "07", "00", "02", "04", "03", "05", "06"),
+  name = c("Nordwest", "Nord", "Nordost", "Alt-West", "Mitte", "Ost", "Süd", "Südost", "West", "Südwest"),
+  stringsAsFactors = FALSE
+)
+geofacet::grid_preview(leipzig_sbb)
+```
+
+```{r}
+leipzig <- data.frame(
+  row = c(1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 6),
+  col = c(1, 2, 3, 4, 5, 1, 2, 3, 4, 1, 2, 3, 4, 5, 2, 3, 4, 5, 1, 5, 1, 2, 4, 1),
+  code = c("or08", "or07", "or14", "or13", "or11", "0r02", "08", "09", "01", "or01", "or12", "00", "02", "or03", "07", "04", "03", "or10", "or09", "or05", "05", "06", "or06", "or04"),
+  name = c("Lützschena-Stahmeln", "Lindenthal", "Wiederitzsch", "Seehausen", "Plaußig", "Burghausen", "Nordwest", "Nord", "Nordost", "Böhlitz-Ehrenberg", "Rückmarsdorf", "Mitte", "Ost", "Engelsdorf", "Alt-West", "Süd", "Südost", "Mölkau", "Miltitz", "Holzhausen", "West", "Südwest", "Liebertwolkwitz", "Hartmannsdorf-Knautnaundorf"),
+  stringsAsFactors = FALSE
+)
+geofacet::grid_preview(leipzig)
+```
+
+```{r}
+germany <- data.frame(
+  row = c(1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5),
+  col = c(2, 3, 1, 3, 4, 2, 3, 4, 1, 2, 2, 3, 4, 1, 3, 2),
+  code = c("01", "13", "04", "02", "12", "03", "15", "11", "05", "07", "06", "16", "14", "10", "09", "08"),
+  name = c("Schleswig-Holstein", "Mecklenburg-Vorpommern", "Bremen", "Hamburg", "Brandenburg", "Lower Saxony", "Saxony-Anhalt", "Berlin", "North Rhine-Westphalia", "Rhineland-Palatinate", "Hesse", "Thuringia", "Saxony", "Saarland", "Bavaria", "Baden-Württemberg"),
+  name_de = c("Schleswig-Holstein", "Mecklenburg-Vorpommern", "Bremen", "Hamburg", "Brandenburg", "Niedersachsen", "Sachsen-Anhalt", "Berlin", "Nordrhein-Westfalen", "Rheinland-Pfalz", "Hessen", "Thüringen", "Sachsen", "Saarland", "Bayern", "Baden-Württemberg"),
+  stringsAsFactors = FALSE
+)
+geofacet::grid_preview(germany)
+```
