@@ -1,0 +1,222 @@
+---
+title: "Introduction to geofacet"
+format: html
+editor: visual
+---
+
+## **Introduction to geofacet**
+
+Source: [`vignettes/geofacet.Rmd`](https://github.com/hafen/geofacet/blob/master/vignettes/geofacet.Rmd)
+
+The geofacet R package provides a way to flexibly visualize data for different geographical regions by providing a ggplot2 faceting function [`facet_geo()`](https://hafen.github.io/geofacet/reference/facet_geo.html) which works just like ggplot2’s built-in faceting, except that the resulting arrangement of panels follows a grid that mimics the original geographic topology as closely as possible.
+
+The idea is similar to that of the [statebin](https://github.com/hrbrmstr/statebins), providing the additional benefits:
+
+- Each cell in the grid can present any amount of data instead of a single value
+
+- Each cell in the grid can be composed of any kind of plot conceivable with ggplot2
+
+- Grids representing any geographic topology (via a set of built-in or user-defined grids) can be used
+
+The merits of this visualization approach are not discussed at length here but will be addressed in a blog post soon (link will be provided when posted) along with a history this approach being used in the past.
+
+## **Installation and Setup**
+
+```{r}
+install.packages("geofacet")
+# or from github:
+# remotes::install_github("hafen/geofacet")
+```
+
+```{r}
+library(geofacet)
+library(ggplot2)
+```
+
+## **Usage**
+
+The main function in this package is [`facet_geo()`](https://hafen.github.io/geofacet/reference/facet_geo.html) and its use can be thought of as equivalent to ggplot2’s [`facet_wrap()`](https://ggplot2.tidyverse.org/reference/facet_wrap.html) except for the output it creates. If you know how to use ggplot2, then you essentially know how to use this package.
+
+Let’s consider an example based on a May 17, 2017 Axios article, “The Emoji States of America”, which uses emoji / Chernoff faces to show various quality-of-life metrics for US states.
+
+This data is available in the geofacet package under the name `state_ranks`.
+
+```{r}
+head(state_ranks)
+summary(USArrests)
+colnames(USArrests)
+```
+
+A state with a rank of 1 is doing the best in the category and a rank of 51 is the worst (Washington DC is included).
+
+Let’s use geofacet to create a bar chart of the state rankings. To do so, we create a ggplot2 plot using [`geom_col()`](https://ggplot2.tidyverse.org/reference/geom_bar.html) to make a bar chart of the variable vs. rank. Then, instead of using [`facet_wrap()`](https://ggplot2.tidyverse.org/reference/facet_wrap.html) to facet the plot by state, we instead use [`facet_geo()`](https://hafen.github.io/geofacet/reference/facet_geo.html):
+
+```{r}
+ggplot(state_ranks, aes(variable, rank, fill = variable)) +
+  geom_col() +
+  coord_flip() +
+  theme_bw() +
+  facet_geo(~ state)
+```
+
+While this plot may not be as fun as the Chernoff faces, geofacet allows us to use a much more powerful visual encoding system (length of bars) to help the viewer much more effectively grasp what is going on in the data. For example, states with very low rankings across most variables (HI, VT, CO, MN) stand out, and geographical trends such as the southern states consistently showing up in the bottom of the rankings stands out as well. Why don’t people sleep in Hawaii?
+
+This plot helps illustrate a couple of advantages this approach has over a traditional geographical visualization approaches such as choropleth plots:
+
+- We can plot multiple values per geographical entity
+
+- We can use more effective visual encoding schemes (color, which is used in choropleth-type maps, is one of the [least effective](https://flowingdata.com/2010/03/20/graphical-perception-learn-the-fundamentals-first/) ways to visually encode information)
+
+Note that other than the arrangement of the facets, every other aspect of this plot behaves in the way you would expect a ggplot2 plot to behave (such as themes, flipping coordinates, etc.).
+
+### **Geofacet Options**
+
+There are a few options in [`facet_geo()`](https://hafen.github.io/geofacet/reference/facet_geo.html) worth discussing:
+
+- With the `grid` argument, we can provide either a string specifying a built-in named grid to use, or we can provide our own grid as a data frame.
+
+- With the `label` argument, we can specify which grid variable we want to use to label the facets.
+
+For example, another built-in grid in the package is called “us_state_grid2”.
+
+```{r}
+head(us_state_grid2)
+```
+
+Let’s use this grid to plot the seasonally adjusted US unemployment rate over time, using the state names as the facet labels:
+
+```{r}
+ggplot(state_unemp, aes(year, rate)) +
+  geom_line() +
+  facet_geo(~ state, grid = "us_state_grid2", label = "name") +
+  scale_x_continuous(labels = function(x) paste0("'", substr(x, 3, 4))) +
+  labs(title = "Seasonally Adjusted US Unemployment Rate 2000-2016",
+       caption = "Data Source: bls.gov",
+       x = "Year",
+       y = "Unemployment Rate (%)") +
+  theme(strip.text.x = element_text(size = 6))
+
+```
+
+In this plot we are using a “free” y-axis, allowing the range of the y-axis to fill the available plotting space for each country. We do this because there is a large range of mean GDP across countries. Ideally ggplot2 would have a “sliced” axis range option that allows the y-axis range to vary but with each panel’s axis having the same length of range, making for a more meaningful comparison across countries.
+
+This plot illustrates one potential downside of a geofaceted plot, which is that if the viewer is not already familiar with the underlying geography, the layout may not be very meaningful. There are some ideas to help with this that are being investigated.
+
+### **List available grids**
+
+To get the list of names of available grids:
+
+```{r}
+get_grid_names()
+```
+
+A much more fun way to design a grid is with a JavaScript app, [“Grid Designer”](https://hafen.github.io/grid-designer/). You can launch this application starting from scratch by visiting [this link](https://hafen.github.io/grid-designer/) or from R by calling:
+
+```         
+grid_design()
+```
+
+This will open up a web application with an empty grid and instructions on how to fill it out. Basically you just need to paste in csv content about the geographic entities (the `row` and `col` columns are not required at this point). For example, you might go to wikipedia to get a list of the names of counties in the state of Washington and enter in that list into the app. Then a grid of squares with these column attributes will be populated and you can interactively drag the squares around to get the grid you want. You can also add a link to a reference map to help you as you arrange the tiles.
+
+Another way to use the designer is to populate it with an existing grid you want to modify. For example, if I want to modify `us_state_grid1`, I can call:
+
+```         
+grid_design(data = us_state_grid2, img = "https://bit.ly/us-grid")
+```
+
+## **More Examples**
+
+### **Australian population by age group**
+
+```{r}
+ggplot(aus_pop, aes(age_group, pop / 1e6, fill = age_group)) +
+  geom_col() +
+  facet_geo(~ code, grid = "aus_grid1") +
+  coord_flip() +
+  labs(
+    title = "Australian Population Breakdown",
+    caption = "Data Source: ABS Labour Force Survey, 12 month average",
+    y = "Population [Millions]") +
+  theme_bw()
+```
+
+### **South Africa population density by province**
+
+```{r}
+ggplot(sa_pop_dens, aes(factor(year), density, fill = factor(year))) +
+  geom_col() +
+  facet_geo(~ province, grid = "sa_prov_grid1") +
+  labs(title = "South Africa population density by province",
+       caption = "Data Source: Statistics SA Census",
+       y = "Population density per square km") +
+  theme_bw()
+```
+
+### **Affordable housing starts by year for boroughs in London**
+
+```{r}
+ggplot(london_afford, aes(x = year, y = starts, fill = year)) +
+  geom_col(position = position_dodge()) +
+  facet_geo(~ code, grid = "gb_london_boroughs_grid", label = "name") +
+  labs(title = "Affordable Housing Starts in London",
+       subtitle = "Each Borough, 2015-16 to 2016-17",
+       caption = "Source: London Datastore", x = "", y = "")
+```
+
+### **Dental health in Scotland**
+
+```{r}
+ggplot(nhs_scot_dental, aes(x = year, y = percent)) +
+  geom_line() +
+  facet_geo(~ name, grid = "nhs_scot_grid") +
+  scale_x_continuous(breaks = c(2004, 2007, 2010, 2013)) +
+  scale_y_continuous(breaks = c(40, 60, 80)) +
+  labs(title = "Child Dental Health in Scotland",
+       subtitle = "Percentage of P1 children in Scotland with no obvious decay experience.",
+       caption = "Source: statistics.gov.scot", x = "", y = "")
+```
+
+### **A few ways to look at the 2016 election results**
+
+```{r}
+ggplot(election, aes("", pct, fill = candidate)) +
+  geom_col(alpha = 0.8, width = 1) +
+  scale_fill_manual(values = c("#4e79a7", "#e15759", "#59a14f")) +
+  facet_geo(~ state, grid = "us_state_grid2") +
+  scale_y_continuous(expand = c(0, 0)) +
+  labs(title = "2016 Election Results",
+       caption = "Data Source: 2016 National Popular Vote Tracker",
+       x = NULL,
+       y = "Percentage of Voters") +
+  theme(axis.title.x = element_blank(),
+        axis.text.x = element_blank(),
+        axis.ticks.x = element_blank(),
+        strip.text.x = element_text(size = 6))
+```
+
+```{r}
+ggplot(election, aes(candidate, pct, fill = candidate)) +
+  geom_col() +
+  scale_fill_manual(values = c("#4e79a7", "#e15759", "#59a14f")) +
+  facet_geo(~ state, grid = "us_state_grid2") +
+  theme_bw() +
+  coord_flip() +
+  labs(title = "2016 Election Results",
+       caption = "Data Source: 2016 National Popular Vote Tracker",
+       x = NULL,
+       y = "Percentage of Voters") +
+  theme(strip.text.x = element_text(size = 6))
+```
+
+```{r}
+ggplot(election, aes(candidate, votes / 1000000, fill = candidate)) +
+  geom_col() +
+  scale_fill_manual(values = c("#4e79a7", "#e15759", "#59a14f")) +
+  facet_geo(~ state, grid = "us_state_grid2") +
+  coord_flip() +
+  labs(title = "2016 Election Results",
+       caption = "Data Source: 2016 National Popular Vote Tracker",
+       x = NULL,
+       y = "Votes (millions)") +
+  theme(strip.text.x = element_text(size = 6))
+```
