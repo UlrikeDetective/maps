@@ -20,7 +20,7 @@ import osmnx as ox
 # We need to select a city that we want to map, and define coordinate reference system to use. In this example, we will also use a buffer to define the area that we later want to retrieve OpenStreetMap data from. Buffering the geocoded coordinates of our city allows us to get an area of interest, and that area will be circular, which gives a nice looking visualization. We can first define our parameters:
 
 # Use command-line argument for city name, default to Rotterdam if not provided
-city_name = sys.argv[1] if len(sys.argv) > 1 else "Osaka, Japan"
+city_name = sys.argv[1] if len(sys.argv) > 1 else "Gdansk, Poland"
 buffer = 5000
 crs = 3035
 
@@ -64,10 +64,11 @@ cities_df = cities_df.to_crs(epsg=4326)
 # OpenStreetMap data
 # Now that we have an area polygon, we can go ahead and use OSMnx to download the road network within that area. In our case, we can download both the networks that are drivable by car and by bikes and then combine them.
 
-polygon = cities_df["buffer"].iloc[0]
-drive_graph = ox.graph_from_polygon(polygon, network_type="drive")
-bike_graph = ox.graph_from_polygon(polygon, network_type="bike")
-graph = nx.compose(drive_graph, bike_graph)
+drive_graph = ox.graph_from_polygon(cities_df['buffer'].iloc[0], network_type='drive')
+# bike_graph = ox.graph_from_polygon(cities_df['buffer'].iloc[0], network_type='bike')
+# graph = nx.compose(drive_graph, bike_graph)
+graph = drive_graph
+
 nodes, edges = ox.graph_to_gdfs(graph)
 
 # This code creates a graph with OSMnx, one for the drivable network and one for the bikeable network. They are then combined into one graph, before splitting the nodes and edges into separate variables. We can now use the edges to visualize the street network of Amsterdam.
