@@ -79,8 +79,8 @@ nodes, edges = ox.graph_to_gdfs(graph)
 output_path.parent.mkdir(parents=True, exist_ok=True)
 
 fig, ax = plt.subplots(figsize=(100, 100))
-fig.patch.set_facecolor("#75BFD3")
-edges.plot(ax=ax, color="white", linewidth=4)
+fig.patch.set_facecolor("#FFFFFF")
+edges.plot(ax=ax, color="black", linewidth=4)
 ax.set_axis_off()
 
 plt.savefig(output_path, format="png", dpi=150)
