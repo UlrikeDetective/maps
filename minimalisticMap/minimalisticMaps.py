@@ -20,7 +20,7 @@ import osmnx as ox
 # We need to select a city that we want to map, and define coordinate reference system to use. In this example, we will also use a buffer to define the area that we later want to retrieve OpenStreetMap data from. Buffering the geocoded coordinates of our city allows us to get an area of interest, and that area will be circular, which gives a nice looking visualization. We can first define our parameters:
 
 # Use command-line argument for city name, default to Rotterdam if not provided
-city_name = sys.argv[1] if len(sys.argv) > 1 else "Gdansk, Poland"
+city_name = sys.argv[1] if len(sys.argv) > 1 else "Warsaw, Poland"
 buffer = 5000
 crs = 3035
 
