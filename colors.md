@@ -11,7 +11,7 @@
 #### Color Combos month
 
 #### Tangerine Color Palettes
-* Citrus Pop: Tangerine #ff8a00 Lemon cream #ffefa6 Frrsh mint #b7f3d0 Ink Black #111111 Clean white #ffffff
+* Citrus Pop: Tangerine #ff8a00 Lemon cream #ffefa6 Fresh mint #b7f3d0 Ink Black #111111 Clean white #ffffff
 * Tangerine Cream: Soft tangerine #f97345 Peach cream #ffe0cf Warm ivory #fff4e9 Cocoa text #4a342c Sage detail #8e9686
 * Burnt Citrus: Burnt Orange #c95f22 Clay brown #7a3e2d Wheat cream #f3c27d Dark Roast #2f241e Olive dust #77724e 
 * Orange teal: Orange pop #ff6a00 deep teal #0f766e Aqua mist #99f6e4 Cream flash #fff7ed Night navy #111827
