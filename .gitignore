@@ -196,3 +196,5 @@ folium/_version.py
 python
 
 .DS_Store
+
+Shapefiles/
