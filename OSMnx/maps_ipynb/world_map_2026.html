@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_e3a282ddd30cbd42ab71381dca07ebd0 {
+                #map_0ed9792bcd30459ca7d9386301c96a9b {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -54,14 +54,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_e3a282ddd30cbd42ab71381dca07ebd0" ></div>
+            <div class="folium-map" id="map_0ed9792bcd30459ca7d9386301c96a9b" ></div>
         
 </body>
 <script>
     
     
-            var map_e3a282ddd30cbd42ab71381dca07ebd0 = L.map(
-                "map_e3a282ddd30cbd42ab71381dca07ebd0",
+            var map_0ed9792bcd30459ca7d9386301c96a9b = L.map(
+                "map_0ed9792bcd30459ca7d9386301c96a9b",
                 {
                     center: [20.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -78,7 +78,7 @@
 
         
     
-            var tile_layer_461d76c461cb02bc57822587d727962b = L.tileLayer(
+            var tile_layer_a2680789883510844f4f5e7c7ff5cd7c = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -95,38 +95,107 @@
             );
         
     
-            tile_layer_461d76c461cb02bc57822587d727962b.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            tile_layer_a2680789883510844f4f5e7c7ff5cd7c.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-        function geo_json_ffdac7422a2a8710956f653ea7993cf8_styler(feature) {
+        function geo_json_9451b7310aa0b06b727e66f718f9acbf_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#33b6bb", "fillColor": "#33b6bb", "fillOpacity": 0.2, "weight": 2};
+            }
+        }
+
+        function geo_json_9451b7310aa0b06b727e66f718f9acbf_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_9451b7310aa0b06b727e66f718f9acbf = L.geoJson(null, {
+                onEachFeature: geo_json_9451b7310aa0b06b727e66f718f9acbf_onEachFeature,
+            
+                style: geo_json_9451b7310aa0b06b727e66f718f9acbf_styler,
+            ...{
+}
+        });
+
+        function geo_json_9451b7310aa0b06b727e66f718f9acbf_add (data) {
+            geo_json_9451b7310aa0b06b727e66f718f9acbf
+                .addData(data);
+        }
+            geo_json_9451b7310aa0b06b727e66f718f9acbf_add({"features": [{"geometry": {"coordinates": [[[-3.3663768, 41.0879577], [-3.3663768, 41.0894996], [-3.3677876, 41.0894996], [-3.3677876, 41.0879577], [-3.3663768, 41.0879577]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Corralejo"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_9451b7310aa0b06b727e66f718f9acbf.bindTooltip(
+                `<div>
+                     Corralejo, El Cardoso de la Sierra, Guadalajara, Castile-La Mancha, Spain
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_9451b7310aa0b06b727e66f718f9acbf.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
+        
+    
+            var marker_ff60f42687384c0b664a14246569e220 = L.marker(
+                [41.08872865, -3.3670822],
+                {
+}
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
+        
+    
+            var div_icon_8b56be12cd32bed53720ef689f0f496d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #33b6bb;\"\u003eCorralejo\u003c/div\u003e",
+  "iconSize": [150, 36],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+            marker_ff60f42687384c0b664a14246569e220.bindTooltip(
+                `<div>
+                     Corralejo, El Cardoso de la Sierra, Guadalajara, Castile-La Mancha, Spain
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ff60f42687384c0b664a14246569e220.setIcon(div_icon_8b56be12cd32bed53720ef689f0f496d);
+            
+    
+        function geo_json_0e349f873b57760462eaf07ae88dd003_styler(feature) {
             switch(feature.id) {
                 default:
                     return {"color": "#96A142", "fillColor": "#96A142", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_ffdac7422a2a8710956f653ea7993cf8_onEachFeature(feature, layer) {
+        function geo_json_0e349f873b57760462eaf07ae88dd003_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_ffdac7422a2a8710956f653ea7993cf8 = L.geoJson(null, {
-                onEachFeature: geo_json_ffdac7422a2a8710956f653ea7993cf8_onEachFeature,
+        var geo_json_0e349f873b57760462eaf07ae88dd003 = L.geoJson(null, {
+                onEachFeature: geo_json_0e349f873b57760462eaf07ae88dd003_onEachFeature,
             
-                style: geo_json_ffdac7422a2a8710956f653ea7993cf8_styler,
+                style: geo_json_0e349f873b57760462eaf07ae88dd003_styler,
             ...{
 }
         });
 
-        function geo_json_ffdac7422a2a8710956f653ea7993cf8_add (data) {
-            geo_json_ffdac7422a2a8710956f653ea7993cf8
+        function geo_json_0e349f873b57760462eaf07ae88dd003_add (data) {
+            geo_json_0e349f873b57760462eaf07ae88dd003
                 .addData(data);
         }
-            geo_json_ffdac7422a2a8710956f653ea7993cf8_add({"features": [{"geometry": {"coordinates": [[[11.065661, 47.4184081], [11.065661, 47.4847451], [10.9324993, 47.4847451], [10.9324993, 47.4184081], [11.065661, 47.4184081]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Grainau"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_0e349f873b57760462eaf07ae88dd003_add({"features": [{"geometry": {"coordinates": [[[11.065661, 47.4184081], [11.065661, 47.4847451], [10.9324993, 47.4847451], [10.9324993, 47.4184081], [11.065661, 47.4184081]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Grainau"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_ffdac7422a2a8710956f653ea7993cf8.bindTooltip(
+            geo_json_0e349f873b57760462eaf07ae88dd003.bindTooltip(
                 `<div>
                      Grainau, Landkreis Garmisch-Partenkirchen, Bavaria, 82491, Germany
                  </div>`,
@@ -136,17 +205,17 @@
             );
         
     
-            geo_json_ffdac7422a2a8710956f653ea7993cf8.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_0e349f873b57760462eaf07ae88dd003.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_26944917ecfea4b971ef061d8f042fb7 = L.marker(
+            var marker_9703c260eb857c1bb9281189abe836d6 = L.marker(
                 [47.451576599999996, 10.999080150000001],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_e4ec763d9eddb63ed0ea05f7bf8fcd87 = L.divIcon({
+            var div_icon_4c81f6477a0d0bfc7017e7b717e70a77 = L.divIcon({
   "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #96A142;\"\u003eGrainau\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
@@ -154,7 +223,7 @@
 });
         
     
-            marker_26944917ecfea4b971ef061d8f042fb7.bindTooltip(
+            marker_9703c260eb857c1bb9281189abe836d6.bindTooltip(
                 `<div>
                      Grainau, Landkreis Garmisch-Partenkirchen, Bavaria, 82491, Germany
                  </div>`,
@@ -164,38 +233,38 @@
             );
         
     
-                marker_26944917ecfea4b971ef061d8f042fb7.setIcon(div_icon_e4ec763d9eddb63ed0ea05f7bf8fcd87);
+                marker_9703c260eb857c1bb9281189abe836d6.setIcon(div_icon_4c81f6477a0d0bfc7017e7b717e70a77);
             
     
-        function geo_json_1eab65f0481c64b9b3288e52cad86c2e_styler(feature) {
+        function geo_json_089e248393a38bb35208dfc0aaf5f8ac_styler(feature) {
             switch(feature.id) {
                 default:
-                    return {"color": "#FFCFC5", "fillColor": "#FFCFC5", "fillOpacity": 0.2, "weight": 2};
+                    return {"color": "#F88F7A", "fillColor": "#F88F7A", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_1eab65f0481c64b9b3288e52cad86c2e_onEachFeature(feature, layer) {
+        function geo_json_089e248393a38bb35208dfc0aaf5f8ac_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_1eab65f0481c64b9b3288e52cad86c2e = L.geoJson(null, {
-                onEachFeature: geo_json_1eab65f0481c64b9b3288e52cad86c2e_onEachFeature,
+        var geo_json_089e248393a38bb35208dfc0aaf5f8ac = L.geoJson(null, {
+                onEachFeature: geo_json_089e248393a38bb35208dfc0aaf5f8ac_onEachFeature,
             
-                style: geo_json_1eab65f0481c64b9b3288e52cad86c2e_styler,
+                style: geo_json_089e248393a38bb35208dfc0aaf5f8ac_styler,
             ...{
 }
         });
 
-        function geo_json_1eab65f0481c64b9b3288e52cad86c2e_add (data) {
-            geo_json_1eab65f0481c64b9b3288e52cad86c2e
+        function geo_json_089e248393a38bb35208dfc0aaf5f8ac_add (data) {
+            geo_json_089e248393a38bb35208dfc0aaf5f8ac
                 .addData(data);
         }
-            geo_json_1eab65f0481c64b9b3288e52cad86c2e_add({"features": [{"geometry": {"coordinates": [[[20.2173455, 49.9676668], [20.2173455, 50.1261338], [19.7922355, 50.1261338], [19.7922355, 49.9676668], [20.2173455, 49.9676668]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Krakow"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_089e248393a38bb35208dfc0aaf5f8ac_add({"features": [{"geometry": {"coordinates": [[[20.2173455, 49.9676668], [20.2173455, 50.1261338], [19.7922355, 50.1261338], [19.7922355, 49.9676668], [20.2173455, 49.9676668]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Krakow"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_1eab65f0481c64b9b3288e52cad86c2e.bindTooltip(
+            geo_json_089e248393a38bb35208dfc0aaf5f8ac.bindTooltip(
                 `<div>
                      Krakow, Lesser Poland Voivodeship, Poland
                  </div>`,
@@ -205,25 +274,25 @@
             );
         
     
-            geo_json_1eab65f0481c64b9b3288e52cad86c2e.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_089e248393a38bb35208dfc0aaf5f8ac.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_f740e1a8e22ca10706194f12c891f3e9 = L.marker(
+            var marker_a72077fa71ba0984d82ee6ab7f3ae162 = L.marker(
                 [50.046900300000004, 20.0047905],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_0d68968c7a69b8ca3578251197d8dc3e = L.divIcon({
-  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #FFCFC5;\"\u003eKrakow\u003c/div\u003e",
+            var div_icon_f3fe6a3155defdd557e0c6e3533e0f00 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #F88F7A;\"\u003eKrakow\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
   "className": "empty",
 });
         
     
-            marker_f740e1a8e22ca10706194f12c891f3e9.bindTooltip(
+            marker_a72077fa71ba0984d82ee6ab7f3ae162.bindTooltip(
                 `<div>
                      Krakow, Lesser Poland Voivodeship, Poland
                  </div>`,
@@ -233,38 +302,38 @@
             );
         
     
-                marker_f740e1a8e22ca10706194f12c891f3e9.setIcon(div_icon_0d68968c7a69b8ca3578251197d8dc3e);
+                marker_a72077fa71ba0984d82ee6ab7f3ae162.setIcon(div_icon_f3fe6a3155defdd557e0c6e3533e0f00);
             
     
-        function geo_json_11f32a34c7243db8ed51c96ed8a8dc4d_styler(feature) {
+        function geo_json_f6d713ba63c58ea2cda2e67eec800758_styler(feature) {
             switch(feature.id) {
                 default:
                     return {"color": "#FE5105", "fillColor": "#FE5105", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_11f32a34c7243db8ed51c96ed8a8dc4d_onEachFeature(feature, layer) {
+        function geo_json_f6d713ba63c58ea2cda2e67eec800758_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_11f32a34c7243db8ed51c96ed8a8dc4d = L.geoJson(null, {
-                onEachFeature: geo_json_11f32a34c7243db8ed51c96ed8a8dc4d_onEachFeature,
+        var geo_json_f6d713ba63c58ea2cda2e67eec800758 = L.geoJson(null, {
+                onEachFeature: geo_json_f6d713ba63c58ea2cda2e67eec800758_onEachFeature,
             
-                style: geo_json_11f32a34c7243db8ed51c96ed8a8dc4d_styler,
+                style: geo_json_f6d713ba63c58ea2cda2e67eec800758_styler,
             ...{
 }
         });
 
-        function geo_json_11f32a34c7243db8ed51c96ed8a8dc4d_add (data) {
-            geo_json_11f32a34c7243db8ed51c96ed8a8dc4d
+        function geo_json_f6d713ba63c58ea2cda2e67eec800758_add (data) {
+            geo_json_f6d713ba63c58ea2cda2e67eec800758
                 .addData(data);
         }
-            geo_json_11f32a34c7243db8ed51c96ed8a8dc4d_add({"features": [{"geometry": {"coordinates": [[[18.9502437, 54.2749189], [18.9502437, 54.4664485], [18.4294955, 54.4664485], [18.4294955, 54.2749189], [18.9502437, 54.2749189]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Gdansk"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_f6d713ba63c58ea2cda2e67eec800758_add({"features": [{"geometry": {"coordinates": [[[18.9502437, 54.2749189], [18.9502437, 54.4664485], [18.4294955, 54.4664485], [18.4294955, 54.2749189], [18.9502437, 54.2749189]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Gdansk"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_11f32a34c7243db8ed51c96ed8a8dc4d.bindTooltip(
+            geo_json_f6d713ba63c58ea2cda2e67eec800758.bindTooltip(
                 `<div>
                      Gdansk, Gdańsk, Pomeranian Voivodeship, Poland
                  </div>`,
@@ -274,17 +343,17 @@
             );
         
     
-            geo_json_11f32a34c7243db8ed51c96ed8a8dc4d.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_f6d713ba63c58ea2cda2e67eec800758.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_e48863d94faf06b0c0a8b5a275202790 = L.marker(
+            var marker_be0de270dfc2480aa25a5d83ac8d7205 = L.marker(
                 [54.3706837, 18.6898696],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_43b2bb806682453a200d680b03a126dd = L.divIcon({
+            var div_icon_fc6e8ba38620b43d9c2579d2c548f58c = L.divIcon({
   "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #FE5105;\"\u003eGdansk\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
@@ -292,7 +361,7 @@
 });
         
     
-            marker_e48863d94faf06b0c0a8b5a275202790.bindTooltip(
+            marker_be0de270dfc2480aa25a5d83ac8d7205.bindTooltip(
                 `<div>
                      Gdansk, Gdańsk, Pomeranian Voivodeship, Poland
                  </div>`,
@@ -302,38 +371,38 @@
             );
         
     
-                marker_e48863d94faf06b0c0a8b5a275202790.setIcon(div_icon_43b2bb806682453a200d680b03a126dd);
+                marker_be0de270dfc2480aa25a5d83ac8d7205.setIcon(div_icon_fc6e8ba38620b43d9c2579d2c548f58c);
             
     
-        function geo_json_db78b64c8f3de5ca296035c9f630d63b_styler(feature) {
+        function geo_json_ccfc911d443a1962d96f6e56570e143d_styler(feature) {
             switch(feature.id) {
                 default:
                     return {"color": "#1400C4", "fillColor": "#1400C4", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_db78b64c8f3de5ca296035c9f630d63b_onEachFeature(feature, layer) {
+        function geo_json_ccfc911d443a1962d96f6e56570e143d_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_db78b64c8f3de5ca296035c9f630d63b = L.geoJson(null, {
-                onEachFeature: geo_json_db78b64c8f3de5ca296035c9f630d63b_onEachFeature,
+        var geo_json_ccfc911d443a1962d96f6e56570e143d = L.geoJson(null, {
+                onEachFeature: geo_json_ccfc911d443a1962d96f6e56570e143d_onEachFeature,
             
-                style: geo_json_db78b64c8f3de5ca296035c9f630d63b_styler,
+                style: geo_json_ccfc911d443a1962d96f6e56570e143d_styler,
             ...{
 }
         });
 
-        function geo_json_db78b64c8f3de5ca296035c9f630d63b_add (data) {
-            geo_json_db78b64c8f3de5ca296035c9f630d63b
+        function geo_json_ccfc911d443a1962d96f6e56570e143d_add (data) {
+            geo_json_ccfc911d443a1962d96f6e56570e143d
                 .addData(data);
         }
-            geo_json_db78b64c8f3de5ca296035c9f630d63b_add({"features": [{"geometry": {"coordinates": [[[21.2711512, 52.0978497], [21.2711512, 52.3681531], [20.8516882, 52.3681531], [20.8516882, 52.0978497], [21.2711512, 52.0978497]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Warsaw"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_ccfc911d443a1962d96f6e56570e143d_add({"features": [{"geometry": {"coordinates": [[[21.2711512, 52.0978497], [21.2711512, 52.3681531], [20.8516882, 52.3681531], [20.8516882, 52.0978497], [21.2711512, 52.0978497]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Warsaw"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_db78b64c8f3de5ca296035c9f630d63b.bindTooltip(
+            geo_json_ccfc911d443a1962d96f6e56570e143d.bindTooltip(
                 `<div>
                      Warsaw, Masovian Voivodeship, Poland
                  </div>`,
@@ -343,17 +412,17 @@
             );
         
     
-            geo_json_db78b64c8f3de5ca296035c9f630d63b.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_ccfc911d443a1962d96f6e56570e143d.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_11edb06a1c3bcd0c74c5d46957cdb44d = L.marker(
+            var marker_c14411594a7f75e66e720743ef1f383a = L.marker(
                 [52.2330014, 21.061419700000002],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_1e940714fac267acc369a533b93b4d42 = L.divIcon({
+            var div_icon_0da145e98f33414b4ead70c566d53165 = L.divIcon({
   "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #1400C4;\"\u003eWarsaw\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
@@ -361,7 +430,7 @@
 });
         
     
-            marker_11edb06a1c3bcd0c74c5d46957cdb44d.bindTooltip(
+            marker_c14411594a7f75e66e720743ef1f383a.bindTooltip(
                 `<div>
                      Warsaw, Masovian Voivodeship, Poland
                  </div>`,
@@ -371,38 +440,38 @@
             );
         
     
-                marker_11edb06a1c3bcd0c74c5d46957cdb44d.setIcon(div_icon_1e940714fac267acc369a533b93b4d42);
+                marker_c14411594a7f75e66e720743ef1f383a.setIcon(div_icon_0da145e98f33414b4ead70c566d53165);
             
     
-        function geo_json_9a73f002e05daf12c3b0c87cfce885be_styler(feature) {
+        function geo_json_afac35e461d79e8f86b73cb62b6f549c_styler(feature) {
             switch(feature.id) {
                 default:
                     return {"color": "#BD0215", "fillColor": "#BD0215", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_9a73f002e05daf12c3b0c87cfce885be_onEachFeature(feature, layer) {
+        function geo_json_afac35e461d79e8f86b73cb62b6f549c_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_9a73f002e05daf12c3b0c87cfce885be = L.geoJson(null, {
-                onEachFeature: geo_json_9a73f002e05daf12c3b0c87cfce885be_onEachFeature,
+        var geo_json_afac35e461d79e8f86b73cb62b6f549c = L.geoJson(null, {
+                onEachFeature: geo_json_afac35e461d79e8f86b73cb62b6f549c_onEachFeature,
             
-                style: geo_json_9a73f002e05daf12c3b0c87cfce885be_styler,
+                style: geo_json_afac35e461d79e8f86b73cb62b6f549c_styler,
             ...{
 }
         });
 
-        function geo_json_9a73f002e05daf12c3b0c87cfce885be_add (data) {
-            geo_json_9a73f002e05daf12c3b0c87cfce885be
+        function geo_json_afac35e461d79e8f86b73cb62b6f549c_add (data) {
+            geo_json_afac35e461d79e8f86b73cb62b6f549c
                 .addData(data);
         }
-            geo_json_9a73f002e05daf12c3b0c87cfce885be_add({"features": [{"geometry": {"coordinates": [[[12.5965709, 45.2312466], [12.5965709, 45.5779981], [12.1668349, 45.5779981], [12.1668349, 45.2312466], [12.5965709, 45.2312466]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Venice"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_afac35e461d79e8f86b73cb62b6f549c_add({"features": [{"geometry": {"coordinates": [[[12.5965709, 45.2312466], [12.5965709, 45.5779981], [12.1668349, 45.5779981], [12.1668349, 45.2312466], [12.5965709, 45.2312466]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Venice"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_9a73f002e05daf12c3b0c87cfce885be.bindTooltip(
+            geo_json_afac35e461d79e8f86b73cb62b6f549c.bindTooltip(
                 `<div>
                      Venice, Venezia, Veneto, 30121-30176, Italy
                  </div>`,
@@ -412,17 +481,17 @@
             );
         
     
-            geo_json_9a73f002e05daf12c3b0c87cfce885be.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_afac35e461d79e8f86b73cb62b6f549c.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_fcf28e7254dae5ed6164fb7cbf49b71d = L.marker(
+            var marker_af88c06399a24de3b8db9cb1eb39ce79 = L.marker(
                 [45.40462235, 12.3817029],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_c2524e82eb1fe4d6441ff6104fd02b27 = L.divIcon({
+            var div_icon_4853e5ec8cd8dd6f48366a278e9becf5 = L.divIcon({
   "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #BD0215;\"\u003eVenice\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
@@ -430,7 +499,7 @@
 });
         
     
-            marker_fcf28e7254dae5ed6164fb7cbf49b71d.bindTooltip(
+            marker_af88c06399a24de3b8db9cb1eb39ce79.bindTooltip(
                 `<div>
                      Venice, Venezia, Veneto, 30121-30176, Italy
                  </div>`,
@@ -440,38 +509,38 @@
             );
         
     
-                marker_fcf28e7254dae5ed6164fb7cbf49b71d.setIcon(div_icon_c2524e82eb1fe4d6441ff6104fd02b27);
+                marker_af88c06399a24de3b8db9cb1eb39ce79.setIcon(div_icon_4853e5ec8cd8dd6f48366a278e9becf5);
             
     
-        function geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b_styler(feature) {
+        function geo_json_4d893ae4d5ad31afbdd42345483b4dcb_styler(feature) {
             switch(feature.id) {
                 default:
-                    return {"color": "#92E1FF", "fillColor": "#92E1FF", "fillOpacity": 0.2, "weight": 2};
+                    return {"color": "#46C6F9", "fillColor": "#46C6F9", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b_onEachFeature(feature, layer) {
+        function geo_json_4d893ae4d5ad31afbdd42345483b4dcb_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b = L.geoJson(null, {
-                onEachFeature: geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b_onEachFeature,
+        var geo_json_4d893ae4d5ad31afbdd42345483b4dcb = L.geoJson(null, {
+                onEachFeature: geo_json_4d893ae4d5ad31afbdd42345483b4dcb_onEachFeature,
             
-                style: geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b_styler,
+                style: geo_json_4d893ae4d5ad31afbdd42345483b4dcb_styler,
             ...{
 }
         });
 
-        function geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b_add (data) {
-            geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b
+        function geo_json_4d893ae4d5ad31afbdd42345483b4dcb_add (data) {
+            geo_json_4d893ae4d5ad31afbdd42345483b4dcb
                 .addData(data);
         }
-            geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b_add({"features": [{"geometry": {"coordinates": [[[7.6341484, 47.5192971], [7.6341484, 47.5899018], [7.5546595, 47.5899018], [7.5546595, 47.5192971], [7.6341484, 47.5192971]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Basel"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_4d893ae4d5ad31afbdd42345483b4dcb_add({"features": [{"geometry": {"coordinates": [[[7.6341484, 47.5192971], [7.6341484, 47.5899018], [7.5546595, 47.5899018], [7.5546595, 47.5192971], [7.6341484, 47.5192971]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Basel"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b.bindTooltip(
+            geo_json_4d893ae4d5ad31afbdd42345483b4dcb.bindTooltip(
                 `<div>
                      Basel, Basel-City, Switzerland
                  </div>`,
@@ -481,25 +550,25 @@
             );
         
     
-            geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_4d893ae4d5ad31afbdd42345483b4dcb.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_a765352a188967243a434ee3ec41eecc = L.marker(
+            var marker_affa4e7505c30574b45b14bde57d3b68 = L.marker(
                 [47.55459945, 7.59440395],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_8431c1309b9f1292461bfe97d274fe38 = L.divIcon({
-  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #92E1FF;\"\u003eBasel\u003c/div\u003e",
+            var div_icon_9ab9431fac7cd59a3b6cbd7ef2b4169e = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #46C6F9;\"\u003eBasel\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
   "className": "empty",
 });
         
     
-            marker_a765352a188967243a434ee3ec41eecc.bindTooltip(
+            marker_affa4e7505c30574b45b14bde57d3b68.bindTooltip(
                 `<div>
                      Basel, Basel-City, Switzerland
                  </div>`,
@@ -509,38 +578,107 @@
             );
         
     
-                marker_a765352a188967243a434ee3ec41eecc.setIcon(div_icon_8431c1309b9f1292461bfe97d274fe38);
+                marker_affa4e7505c30574b45b14bde57d3b68.setIcon(div_icon_9ab9431fac7cd59a3b6cbd7ef2b4169e);
             
     
-        function geo_json_837751de2648921b270a4fc06ea2232c_styler(feature) {
+        function geo_json_4cc8fcfedff66111a0c91a68f254b1ac_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#FE018F", "fillColor": "#FE018F", "fillOpacity": 0.2, "weight": 2};
+            }
+        }
+
+        function geo_json_4cc8fcfedff66111a0c91a68f254b1ac_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_4cc8fcfedff66111a0c91a68f254b1ac = L.geoJson(null, {
+                onEachFeature: geo_json_4cc8fcfedff66111a0c91a68f254b1ac_onEachFeature,
+            
+                style: geo_json_4cc8fcfedff66111a0c91a68f254b1ac_styler,
+            ...{
+}
+        });
+
+        function geo_json_4cc8fcfedff66111a0c91a68f254b1ac_add (data) {
+            geo_json_4cc8fcfedff66111a0c91a68f254b1ac
+                .addData(data);
+        }
+            geo_json_4cc8fcfedff66111a0c91a68f254b1ac_add({"features": [{"geometry": {"coordinates": [[[12.2416113, 57.4996713], [12.2416113, 57.8660038], [11.2315225, 57.8660038], [11.2315225, 57.4996713], [12.2416113, 57.4996713]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "G\u00f6teborg"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_4cc8fcfedff66111a0c91a68f254b1ac.bindTooltip(
+                `<div>
+                     Göteborgs Stad, Västra Götaland County, Sweden
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_4cc8fcfedff66111a0c91a68f254b1ac.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
+        
+    
+            var marker_ad713338342206a05d27019635a69b24 = L.marker(
+                [57.68283755, 11.7365669],
+                {
+}
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
+        
+    
+            var div_icon_b7955eef51f01f0dca894b318e37b3f4 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #FE018F;\"\u003eG\u00f6teborg\u003c/div\u003e",
+  "iconSize": [150, 36],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+            marker_ad713338342206a05d27019635a69b24.bindTooltip(
+                `<div>
+                     Göteborgs Stad, Västra Götaland County, Sweden
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ad713338342206a05d27019635a69b24.setIcon(div_icon_b7955eef51f01f0dca894b318e37b3f4);
+            
+    
+        function geo_json_2aad9c8a8c7c2cb98278cce5709636c6_styler(feature) {
             switch(feature.id) {
                 default:
                     return {"color": "#FE640E", "fillColor": "#FE640E", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_837751de2648921b270a4fc06ea2232c_onEachFeature(feature, layer) {
+        function geo_json_2aad9c8a8c7c2cb98278cce5709636c6_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_837751de2648921b270a4fc06ea2232c = L.geoJson(null, {
-                onEachFeature: geo_json_837751de2648921b270a4fc06ea2232c_onEachFeature,
+        var geo_json_2aad9c8a8c7c2cb98278cce5709636c6 = L.geoJson(null, {
+                onEachFeature: geo_json_2aad9c8a8c7c2cb98278cce5709636c6_onEachFeature,
             
-                style: geo_json_837751de2648921b270a4fc06ea2232c_styler,
+                style: geo_json_2aad9c8a8c7c2cb98278cce5709636c6_styler,
             ...{
 }
         });
 
-        function geo_json_837751de2648921b270a4fc06ea2232c_add (data) {
-            geo_json_837751de2648921b270a4fc06ea2232c
+        function geo_json_2aad9c8a8c7c2cb98278cce5709636c6_add (data) {
+            geo_json_2aad9c8a8c7c2cb98278cce5709636c6
                 .addData(data);
         }
-            geo_json_837751de2648921b270a4fc06ea2232c_add({"features": [{"geometry": {"coordinates": [[[13.1295052, 55.5479606], [13.1295052, 55.6503655], [12.9097653, 55.6503655], [12.9097653, 55.5479606], [13.1295052, 55.5479606]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Malm\u00f6"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_2aad9c8a8c7c2cb98278cce5709636c6_add({"features": [{"geometry": {"coordinates": [[[13.1295052, 55.5479606], [13.1295052, 55.6503655], [12.9097653, 55.6503655], [12.9097653, 55.5479606], [13.1295052, 55.5479606]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Malm\u00f6"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_837751de2648921b270a4fc06ea2232c.bindTooltip(
+            geo_json_2aad9c8a8c7c2cb98278cce5709636c6.bindTooltip(
                 `<div>
                      Malmö, Malmö kommun, Skåne County, Sweden
                  </div>`,
@@ -550,17 +688,17 @@
             );
         
     
-            geo_json_837751de2648921b270a4fc06ea2232c.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_2aad9c8a8c7c2cb98278cce5709636c6.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_1865a1e931923913b82f0ebe713d4447 = L.marker(
+            var marker_6b8547bd2c2bc7859977ba2c3e6763b9 = L.marker(
                 [55.59916305, 13.01963525],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_c43d0eee7d601e2e43f367d247221d97 = L.divIcon({
+            var div_icon_ebd76064208ab8e5abe6cd14a188eb4e = L.divIcon({
   "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #FE640E;\"\u003eMalm\u00f6\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
@@ -568,7 +706,7 @@
 });
         
     
-            marker_1865a1e931923913b82f0ebe713d4447.bindTooltip(
+            marker_6b8547bd2c2bc7859977ba2c3e6763b9.bindTooltip(
                 `<div>
                      Malmö, Malmö kommun, Skåne County, Sweden
                  </div>`,
@@ -578,107 +716,38 @@
             );
         
     
-                marker_1865a1e931923913b82f0ebe713d4447.setIcon(div_icon_c43d0eee7d601e2e43f367d247221d97);
+                marker_6b8547bd2c2bc7859977ba2c3e6763b9.setIcon(div_icon_ebd76064208ab8e5abe6cd14a188eb4e);
             
     
-        function geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe_styler(feature) {
-            switch(feature.id) {
-                default:
-                    return {"color": "#FED593", "fillColor": "#FED593", "fillOpacity": 0.2, "weight": 2};
-            }
-        }
-
-        function geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe_onEachFeature(feature, layer) {
-
-            layer.on({
-            });
-        };
-        var geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe = L.geoJson(null, {
-                onEachFeature: geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe_onEachFeature,
-            
-                style: geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe_styler,
-            ...{
-}
-        });
-
-        function geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe_add (data) {
-            geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe
-                .addData(data);
-        }
-            geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe_add({"features": [{"geometry": {"coordinates": [[[-75.659037, 43.881475], [-75.659037, 43.905213], [-75.686912, 43.905213], [-75.686912, 43.881475], [-75.659037, 43.881475]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Copenhagen"}, "type": "Feature"}], "type": "FeatureCollection"});
-
-        
-    
-            geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe.bindTooltip(
-                `<div>
-                     Village of Copenhagen, Town of Denmark, Lewis County, New York, United States
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
-        
-    
-            var marker_a44adef57d6ee7fe0227d1e1c38d905f = L.marker(
-                [43.893344, -75.67297450000001],
-                {
-}
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
-        
-    
-            var div_icon_07895d83cd795c02a35c15288731c3d8 = L.divIcon({
-  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #FED593;\"\u003eCopenhagen\u003c/div\u003e",
-  "iconSize": [150, 36],
-  "iconAnchor": [0, 0],
-  "className": "empty",
-});
-        
-    
-            marker_a44adef57d6ee7fe0227d1e1c38d905f.bindTooltip(
-                `<div>
-                     Village of Copenhagen, Town of Denmark, Lewis County, New York, United States
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_a44adef57d6ee7fe0227d1e1c38d905f.setIcon(div_icon_07895d83cd795c02a35c15288731c3d8);
-            
-    
-        function geo_json_0e2df9185c611b6f97976f618c77f2b0_styler(feature) {
+        function geo_json_fac921f28a7763af2e40d433633951e4_styler(feature) {
             switch(feature.id) {
                 default:
                     return {"color": "#830914", "fillColor": "#830914", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_0e2df9185c611b6f97976f618c77f2b0_onEachFeature(feature, layer) {
+        function geo_json_fac921f28a7763af2e40d433633951e4_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_0e2df9185c611b6f97976f618c77f2b0 = L.geoJson(null, {
-                onEachFeature: geo_json_0e2df9185c611b6f97976f618c77f2b0_onEachFeature,
+        var geo_json_fac921f28a7763af2e40d433633951e4 = L.geoJson(null, {
+                onEachFeature: geo_json_fac921f28a7763af2e40d433633951e4_onEachFeature,
             
-                style: geo_json_0e2df9185c611b6f97976f618c77f2b0_styler,
+                style: geo_json_fac921f28a7763af2e40d433633951e4_styler,
             ...{
 }
         });
 
-        function geo_json_0e2df9185c611b6f97976f618c77f2b0_add (data) {
-            geo_json_0e2df9185c611b6f97976f618c77f2b0
+        function geo_json_fac921f28a7763af2e40d433633951e4_add (data) {
+            geo_json_fac921f28a7763af2e40d433633951e4
                 .addData(data);
         }
-            geo_json_0e2df9185c611b6f97976f618c77f2b0_add({"features": [{"geometry": {"coordinates": [[[-83.9473403, 9.8073124], [-83.9473403, 9.9925839], [-84.1858002, 9.9925839], [-84.1858002, 9.8073124], [-83.9473403, 9.8073124]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "San Jose"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_fac921f28a7763af2e40d433633951e4_add({"features": [{"geometry": {"coordinates": [[[-83.9473403, 9.8073124], [-83.9473403, 9.9925839], [-84.1858002, 9.9925839], [-84.1858002, 9.8073124], [-83.9473403, 9.8073124]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "San Jose"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_0e2df9185c611b6f97976f618c77f2b0.bindTooltip(
+            geo_json_fac921f28a7763af2e40d433633951e4.bindTooltip(
                 `<div>
                      San José, San Jose Province, Costa Rica
                  </div>`,
@@ -688,17 +757,17 @@
             );
         
     
-            geo_json_0e2df9185c611b6f97976f618c77f2b0.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_fac921f28a7763af2e40d433633951e4.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_5ee489da6073bb6efd68ce7110138965 = L.marker(
+            var marker_78e1e113e2683f251f8d8e039e9577c8 = L.marker(
                 [9.89994815, -84.06657025],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_2ac3453ac7f30fe4f987f9eb31e173ef = L.divIcon({
+            var div_icon_5e6f8ea6828f4996eaa28c44c992c5ae = L.divIcon({
   "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #830914;\"\u003eSan Jose\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
@@ -706,7 +775,7 @@
 });
         
     
-            marker_5ee489da6073bb6efd68ce7110138965.bindTooltip(
+            marker_78e1e113e2683f251f8d8e039e9577c8.bindTooltip(
                 `<div>
                      San José, San Jose Province, Costa Rica
                  </div>`,
@@ -716,40 +785,40 @@
             );
         
     
-                marker_5ee489da6073bb6efd68ce7110138965.setIcon(div_icon_2ac3453ac7f30fe4f987f9eb31e173ef);
+                marker_78e1e113e2683f251f8d8e039e9577c8.setIcon(div_icon_5e6f8ea6828f4996eaa28c44c992c5ae);
             
     
-        function geo_json_8074752af84b87d5c3090ddfe9f1ece3_styler(feature) {
+        function geo_json_c141fc8b74609f70e8fdce2f9fcc2320_styler(feature) {
             switch(feature.id) {
                 default:
-                    return {"color": "#D2E8FD", "fillColor": "#D2E8FD", "fillOpacity": 0.2, "weight": 2};
+                    return {"color": "#E1D426", "fillColor": "#E1D426", "fillOpacity": 0.2, "weight": 2};
             }
         }
 
-        function geo_json_8074752af84b87d5c3090ddfe9f1ece3_onEachFeature(feature, layer) {
+        function geo_json_c141fc8b74609f70e8fdce2f9fcc2320_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_8074752af84b87d5c3090ddfe9f1ece3 = L.geoJson(null, {
-                onEachFeature: geo_json_8074752af84b87d5c3090ddfe9f1ece3_onEachFeature,
+        var geo_json_c141fc8b74609f70e8fdce2f9fcc2320 = L.geoJson(null, {
+                onEachFeature: geo_json_c141fc8b74609f70e8fdce2f9fcc2320_onEachFeature,
             
-                style: geo_json_8074752af84b87d5c3090ddfe9f1ece3_styler,
+                style: geo_json_c141fc8b74609f70e8fdce2f9fcc2320_styler,
             ...{
 }
         });
 
-        function geo_json_8074752af84b87d5c3090ddfe9f1ece3_add (data) {
-            geo_json_8074752af84b87d5c3090ddfe9f1ece3
+        function geo_json_c141fc8b74609f70e8fdce2f9fcc2320_add (data) {
+            geo_json_c141fc8b74609f70e8fdce2f9fcc2320
                 .addData(data);
         }
-            geo_json_8074752af84b87d5c3090ddfe9f1ece3_add({"features": [{"geometry": {"coordinates": [[[-83.8390364, 9.2534787], [-83.8390364, 9.5720137], [-84.254185, 9.5720137], [-84.254185, 9.2534787], [-83.8390364, 9.2534787]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Quepos"}, "type": "Feature"}], "type": "FeatureCollection"});
+            geo_json_c141fc8b74609f70e8fdce2f9fcc2320_add({"features": [{"geometry": {"coordinates": [[[-85.1651628, 9.6375609], [-85.1651628, 9.6500552], [-85.1779884, 9.6500552], [-85.1779884, 9.6375609], [-85.1651628, 9.6375609]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Santa Teresa Beach"}, "type": "Feature"}], "type": "FeatureCollection"});
 
         
     
-            geo_json_8074752af84b87d5c3090ddfe9f1ece3.bindTooltip(
+            geo_json_c141fc8b74609f70e8fdce2f9fcc2320.bindTooltip(
                 `<div>
-                     Quepos, Puntarenas Province, Costa Rica
+                     Playa Santa Teresa, Santa Teresa, Cóbano, Puntarenas, Puntarenas Province, 60111, Costa Rica
                  </div>`,
                 {
   "sticky": true,
@@ -757,25 +826,66 @@
             );
         
     
-            geo_json_8074752af84b87d5c3090ddfe9f1ece3.addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            geo_json_c141fc8b74609f70e8fdce2f9fcc2320.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var marker_a2bf84d2a7574a610e5a1408effaefe9 = L.marker(
-                [9.4127462, -84.0466107],
+            var marker_759a561520b9c17782ba7781f4d5bcfe = L.marker(
+                [9.64380805, -85.17157560000001],
                 {
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
         
     
-            var div_icon_b83524503bc6ffd54c9a991c6caf2827 = L.divIcon({
-  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #D2E8FD;\"\u003eQuepos\u003c/div\u003e",
+            var div_icon_891fd727b5c01b98ccf0697739cfffcb = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #E1D426;\"\u003eSanta Teresa Beach\u003c/div\u003e",
   "iconSize": [150, 36],
   "iconAnchor": [0, 0],
   "className": "empty",
 });
         
     
-            marker_a2bf84d2a7574a610e5a1408effaefe9.bindTooltip(
+            marker_759a561520b9c17782ba7781f4d5bcfe.bindTooltip(
+                `<div>
+                     Playa Santa Teresa, Santa Teresa, Cóbano, Puntarenas, Puntarenas Province, 60111, Costa Rica
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_759a561520b9c17782ba7781f4d5bcfe.setIcon(div_icon_891fd727b5c01b98ccf0697739cfffcb);
+            
+    
+        function geo_json_bb68871c0a5c5bbcef825fba3a2cd45e_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#175D9F", "fillColor": "#175D9F", "fillOpacity": 0.2, "weight": 2};
+            }
+        }
+
+        function geo_json_bb68871c0a5c5bbcef825fba3a2cd45e_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_bb68871c0a5c5bbcef825fba3a2cd45e = L.geoJson(null, {
+                onEachFeature: geo_json_bb68871c0a5c5bbcef825fba3a2cd45e_onEachFeature,
+            
+                style: geo_json_bb68871c0a5c5bbcef825fba3a2cd45e_styler,
+            ...{
+}
+        });
+
+        function geo_json_bb68871c0a5c5bbcef825fba3a2cd45e_add (data) {
+            geo_json_bb68871c0a5c5bbcef825fba3a2cd45e
+                .addData(data);
+        }
+            geo_json_bb68871c0a5c5bbcef825fba3a2cd45e_add({"features": [{"geometry": {"coordinates": [[[-83.8390364, 9.2534787], [-83.8390364, 9.5720137], [-84.254185, 9.5720137], [-84.254185, 9.2534787], [-83.8390364, 9.2534787]]], "type": "Polygon"}, "id": "0", "properties": {"Name": "Quepos"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_bb68871c0a5c5bbcef825fba3a2cd45e.bindTooltip(
                 `<div>
                      Quepos, Puntarenas Province, Costa Rica
                  </div>`,
@@ -785,35 +895,65 @@
             );
         
     
-                marker_a2bf84d2a7574a610e5a1408effaefe9.setIcon(div_icon_b83524503bc6ffd54c9a991c6caf2827);
+            geo_json_bb68871c0a5c5bbcef825fba3a2cd45e.addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
+        
+    
+            var marker_60e6580db491503e5dd6fc675d8d8103 = L.marker(
+                [9.4127462, -84.0466107],
+                {
+}
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
+        
+    
+            var div_icon_82b87bd6380295c578f37b1ae98437b0 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 14pt; font-weight: bold; color: #175D9F;\"\u003eQuepos\u003c/div\u003e",
+  "iconSize": [150, 36],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+            marker_60e6580db491503e5dd6fc675d8d8103.bindTooltip(
+                `<div>
+                     Quepos, Puntarenas Province, Costa Rica
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_60e6580db491503e5dd6fc675d8d8103.setIcon(div_icon_82b87bd6380295c578f37b1ae98437b0);
             
     
-            var layer_control_89d0d71f06745eaf025275cc592aebba_layers = {
+            var layer_control_83bb9187d4143ffdb1df6e0cd7a3484e_layers = {
                 base_layers : {
-                    "openstreetmap" : tile_layer_461d76c461cb02bc57822587d727962b,
+                    "openstreetmap" : tile_layer_a2680789883510844f4f5e7c7ff5cd7c,
                 },
                 overlays :  {
-                    "Grainau Boundary" : geo_json_ffdac7422a2a8710956f653ea7993cf8,
-                    "Krakow Boundary" : geo_json_1eab65f0481c64b9b3288e52cad86c2e,
-                    "Gdansk Boundary" : geo_json_11f32a34c7243db8ed51c96ed8a8dc4d,
-                    "Warsaw Boundary" : geo_json_db78b64c8f3de5ca296035c9f630d63b,
-                    "Venice Boundary" : geo_json_9a73f002e05daf12c3b0c87cfce885be,
-                    "Basel Boundary" : geo_json_aae3f56e21c9958ab09e40b8d1d7ab7b,
-                    "Malm\u00f6 Boundary" : geo_json_837751de2648921b270a4fc06ea2232c,
-                    "Copenhagen Boundary" : geo_json_93f11a01d601f60d6ba8ac3e8dba7dfe,
-                    "San Jose Boundary" : geo_json_0e2df9185c611b6f97976f618c77f2b0,
-                    "Quepos Boundary" : geo_json_8074752af84b87d5c3090ddfe9f1ece3,
+                    "Corralejo Boundary" : geo_json_9451b7310aa0b06b727e66f718f9acbf,
+                    "Grainau Boundary" : geo_json_0e349f873b57760462eaf07ae88dd003,
+                    "Krakow Boundary" : geo_json_089e248393a38bb35208dfc0aaf5f8ac,
+                    "Gdansk Boundary" : geo_json_f6d713ba63c58ea2cda2e67eec800758,
+                    "Warsaw Boundary" : geo_json_ccfc911d443a1962d96f6e56570e143d,
+                    "Venice Boundary" : geo_json_afac35e461d79e8f86b73cb62b6f549c,
+                    "Basel Boundary" : geo_json_4d893ae4d5ad31afbdd42345483b4dcb,
+                    "G\u00f6teborg Boundary" : geo_json_4cc8fcfedff66111a0c91a68f254b1ac,
+                    "Malm\u00f6 Boundary" : geo_json_2aad9c8a8c7c2cb98278cce5709636c6,
+                    "San Jose Boundary" : geo_json_fac921f28a7763af2e40d433633951e4,
+                    "Santa Teresa Beach Boundary" : geo_json_c141fc8b74609f70e8fdce2f9fcc2320,
+                    "Quepos Boundary" : geo_json_bb68871c0a5c5bbcef825fba3a2cd45e,
                 },
             };
-            let layer_control_89d0d71f06745eaf025275cc592aebba = L.control.layers(
-                layer_control_89d0d71f06745eaf025275cc592aebba_layers.base_layers,
-                layer_control_89d0d71f06745eaf025275cc592aebba_layers.overlays,
+            let layer_control_83bb9187d4143ffdb1df6e0cd7a3484e = L.control.layers(
+                layer_control_83bb9187d4143ffdb1df6e0cd7a3484e_layers.base_layers,
+                layer_control_83bb9187d4143ffdb1df6e0cd7a3484e_layers.overlays,
                 {
   "position": "topright",
   "collapsed": true,
   "autoZIndex": true,
 }
-            ).addTo(map_e3a282ddd30cbd42ab71381dca07ebd0);
+            ).addTo(map_0ed9792bcd30459ca7d9386301c96a9b);
 
         
 </script>
