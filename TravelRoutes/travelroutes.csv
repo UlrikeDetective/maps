@@ -2,8 +2,8 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2026,train,Binz,Leipzig,54.0333,13.9167,51.3397,12.3731,2026_01
 2026,flight,Leipzig,Fuerteventura,51.3397,12.3731,28.3587,-13.8633,2026_02
 2026,flight,Fuerteventura,Leipzig,28.3587,-13.8633,51.3397,12.3731,2026_02
-2026,train,Leipzig,Grainau,51.3397,12.3731,51.0333,13.0833,2026_03
-2026,train,Grainau,Leipzig,51.0333,13.0833,51.3397,12.3731,2026_03
+2026,train,Leipzig,Grainau,51.3397,12.3731,47.4698, 11.0306,2026_03
+2026,train,Grainau,Leipzig,47.4698, 11.0306,51.3397,12.3731,2026_03
 2026,flight,Leipzig,Frankfurt,51.3397,12.3731,50.1109,8.6821,2026_04
 2026,flight,Frankfurt,Athens,50.1109,8.6821,37.9838,23.7275,2026_04
 2026,flight,Athens,Frankfurt,37.9838,23.7275,50.1109,8.6821,2026_04
@@ -35,8 +35,8 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2025,train,Binz,Leipzig,54.0333,13.9167,51.3397,12.3731,2025_01
 2025,flight,Leipzig,Fuerteventura,51.3397,12.3731,28.3587,-13.8633,2025_02
 2025,flight,Fuerteventura,Leipzig,28.3587,-13.8633,51.3397,12.3731,2025_02
-2025,train,Leipzig,Grainau,51.3397,12.3731,51.0333,13.0833,2025_03
-2025,train,Grainau,Leipzig,51.0333,13.0833,51.3397,12.3731,2025_03
+2025,train,Leipzig,Grainau,51.3397,12.3731,47.4698, 11.0306,,2025_03
+2025,train,Grainau,Leipzig,47.4698, 11.0306,51.3397,12.3731,2025_03
 2025,train,Leipzig,Berlin,51.3397,12.3731,52.52,13.405,2025_04
 2025,train,Berlin,Leipzig,52.52,13.405,51.3397,12.3731,2025_04
 2025,train,Leipzig,Berlin,51.3397,12.3731,52.52,13.405,2025_05
@@ -80,8 +80,8 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2024,train,Binz,Leipzig,54.0333,13.9167,51.3397,12.3731,2024_01
 2024,flight,Leipzig,Fuerteventura,51.3397,12.3731,28.3587,-13.8633,2024_02
 2024,flight,Fuerteventura,Leipzig,28.3587,-13.8633,51.3397,12.3731,2024_02
-2024,train,Leipzig,Grainau,51.3397,12.3731,51.0333,13.0833,2024_03
-2024,train,Grainau,Leipzig,51.0333,13.0833,51.3397,12.3731,2024_03
+2024,train,Leipzig,Grainau,51.3397,12.3731,47.4698, 11.0306,2024_03
+2024,train,Grainau,Leipzig,47.4698, 11.0306,51.3397,12.3731,2024_03
 2024,flight,Leipzig,Frankfurt,51.3397,12.3731,50.1109,8.6821,2024_04
 2024,flight,Frankfurt,Venice,50.1109,8.6821,45.4408,12.3155,2024_04
 2024,flight,Venice,Frankfurt,45.4408,12.3155,50.1109,8.6821,2024_04
@@ -103,7 +103,7 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2024,flight,Austin,Frankfurt,30.2672,-97.7431,50.1109,8.6821,2024_07
 2024,flight,Frankfurt,Leipzig,50.1109,8.6821,51.3397,12.3731,2024_07
 2024,train,Leipzig,Binz,51.3397,12.3731,54.0333,13.9167,2024_08
-2023,train,Grainau,Leipzig,51.0333,13.0833,51.3397,12.3731,2023_01
+2023,train,Grainau,Leipzig,47.4698, 11.0306,51.3397,12.3731,2023_01
 2023,flight,Leipzig,Fuerteventura,51.3397,12.3731,28.3587,-13.8633,2023_02
 2023,flight,Fuerteventura,Leipzig,28.3587,-13.8633,51.3397,12.3731,2023_02
 2023,flight,Leipzig,Frankfurt,51.3397,12.3731,50.1109,8.6821,2023_03
@@ -154,7 +154,7 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2022,train,Paris,Leipzig,48.8566,2.3522,51.3397,12.3731,2022_09
 2022,train,Leipzig,Binz,51.3397,12.3731,54.0333,13.9167,2022_10
 2022,train,Binz,Leipzig,54.0333,13.9167,51.3397,12.3731,2022_10
-2022,train,Leipzig,Grainau,51.3397,12.3731,51.0333,13.0833,2022_11
+2022,train,Leipzig,Grainau,51.3397,12.3731,47.4698, 11.0306,2022_11
 2021,train,Leipzig,Emden,51.3397,12.3731,53.3671,7.2069,2021_01
 2021,ferry,Emden,Borkum,53.3671,7.2069,53.5833,6.7,2021_01
 2021,ferry,Borkum,Emden,53.5833,6.7,53.3671,7.2069,2021_01
@@ -174,7 +174,7 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2021,train,Basel,Leipzig,47.5596,7.5886,51.3397,12.3731,2021_04
 2021,flight,Leipzig,Fuerteventura,51.3397,12.3731,28.3587,-13.8633,2021_05
 2021,flight,Fuerteventura,Leipzig,28.3587,-13.8633,51.3397,12.3731,2021_05
-2021,train,Leipzig,Grainau,51.3397,12.3731,51.0333,13.0833,2021_06
+2021,train,Leipzig,Grainau,51.3397,12.3731,47.4698, 11.0306,2021_06
 2020,train,Leipzig,Berlin,51.3397,12.3731,52.52,13.405,2020_01
 2020,train,Berlin,Leipzig,52.52,13.405,51.3397,12.3731,2020_01
 2020,train,Leipzig,Königstein Sächsische Schweiz,51.3397,12.3731,50.9114,14.1389,2020_02
@@ -208,4 +208,4 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2019,train,Berlin,Leipzig,52.52,13.405,51.3397,12.3731,2019_06
 2019,train,Leipzig,Eibsee,51.3397,12.3731,47.5742,11.0046,2019_07
 2019,train,Eibsee,Leipzig,47.5742,11.0046,51.3397,12.3731,2019_07
-2019,train,Leipzig,Grainau,51.3397,12.3731,51.0333,13.0833,2019_08
+2019,train,Leipzig,Grainau,51.3397,12.3731,47.4698, 11.0306,2019_08
