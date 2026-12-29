@@ -13,7 +13,8 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2026,train,Leipzig,Venice,51.3397,12.3731,45.4408,12.3155,2026_06,Europe
 2026,train,Venice,Basel,45.4408,12.3155,47.5596,7.5886,2026_06,Europe
 2026,train,Basel,Leipzig,47.5596,7.5886,51.3397,12.3731,2026_06,Europe
-2026,train,Gdansk,Krakow,54.352,18.6466,50.0647,19.945,2026_07,Europe
+2026,train,Gdansk,Warsaw,54.352,18.6466,52.2094,21.0205,2026_07,Europe
+2026,train,Warsaw,Krakow,52.2094,21.0205,50.0647,19.945,2026_07,Europe
 2026,train,Krakow,Leipzig,50.0647,19.945,51.3397,12.3731,2026_07,Europe
 2026,train,Leipzig,Goteborg,51.3397,12.3731,57.7089,11.9746,2026_08,Europe
 2026,train,Goteborg,Malmö,57.7089,11.9746,55.605,13.0038,2026_08,Europe

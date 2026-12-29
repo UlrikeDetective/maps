@@ -1,5 +1,12 @@
 # see .env file for bash commands
 
+""" python /path/to/your/file \
+  --csv /path/to/your/file.csv \
+  --land-shapefile /path/to/your/file.shp \
+  --year 2026 \
+  --mode all \ (train, flight, ferry, car)
+  --travel all (Europe, Asia, America, Ocean) """
+
 from __future__ import annotations
 
 import argparse

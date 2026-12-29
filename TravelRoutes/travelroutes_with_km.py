@@ -1,3 +1,12 @@
+# see .env file for bash commands
+
+""" python /path/to/your/file \
+  --csv /path/to/your/file.csv \
+  --land-shapefile /path/to/your/file.shp \
+  --year 2026 \
+  --mode all \ (train, flight, ferry, car)
+  --travel all (Europe, Asia, America, Ocean) """
+
 from __future__ import annotations
 
 import argparse
@@ -271,10 +280,10 @@ def render_png(
 
         ax.text(
             0.015,
-            0.02,
+            0.022,
             "\n".join(summary_lines),
             transform=ax.transAxes,
-            ha="left",
+            ha="right",
             va="bottom",
             fontsize=7.8,
             family="monospace",
