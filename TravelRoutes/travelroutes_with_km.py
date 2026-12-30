@@ -1,11 +1,12 @@
 # see .env file for bash commands
 
-""" python /path/to/your/file \
-  --csv /path/to/your/file.csv \
-  --land-shapefile /path/to/your/file.shp \
-  --year 2026 \
-  --mode all \ (train, flight, ferry, car)
-  --travel all (Europe, Asia, America, Ocean) """
+# Example CLI usage:
+# python /path/to/your/file \
+#   --csv /path/to/your/file.csv \
+#   --land-shapefile /path/to/your/file.shp \
+#   --year 2026 \
+#   --mode all \
+#   --travel all
 
 from __future__ import annotations
 
@@ -194,7 +195,7 @@ def render_png(
     fig, ax = plt.subplots(figsize=figsize)
     fig.patch.set_facecolor(bg_color)
     ax.set_facecolor(bg_color)
-    plt.subplots_adjust(top=0.86)
+    fig.subplots_adjust(left=0.02, right=0.98, top=0.90, bottom=0.03)
 
     if land_gdf is not None and not land_gdf.empty:
         land_gdf.plot(ax=ax, facecolor=land_color, edgecolor="#9aa5b1", linewidth=0.4, zorder=1)
@@ -283,7 +284,7 @@ def render_png(
             0.022,
             "\n".join(summary_lines),
             transform=ax.transAxes,
-            ha="right",
+            ha="left",
             va="bottom",
             fontsize=7.8,
             family="monospace",
@@ -297,17 +298,22 @@ def render_png(
             zorder=7,
         )
 
+    # Use smaller vertical padding if the map is very wide (e.g., Europe + East Asia)
     if all_lons and all_lats:
-        pad_x = max((max(all_lons) - min(all_lons)) * 0.12, 2.0)
-        pad_y = max((max(all_lats) - min(all_lats)) * 0.12, 2.0)
+        lon_span = max(all_lons) - min(all_lons)
+        lat_span = max(all_lats) - min(all_lats)
+        pad_x = max(lon_span * 0.06, 2.0)
+        pad_y = max(lat_span * 0.08, 2.0)
         ax.set_xlim(min(all_lons) - pad_x, max(all_lons) + pad_x)
         ax.set_ylim(min(all_lats) - pad_y, max(all_lats) + pad_y)
 
     ax.set_aspect("equal")
     ax.set_axis_off()
 
-    fig.suptitle(title, fontproperties=_pick_font(28), color="#102a43", ha="center", y=0.97)
-    fig.text(0.5, 0.91, subtitle, fontproperties=_pick_font(13), color="#334e68", ha="center")
+    fig.subplots_adjust(left=0.02, right=0.98, top=0.86, bottom=0.03)
+    fig.suptitle(title, fontproperties=_pick_font(24), color="#102a43", ha="center", y=0.985)
+    fig.text(0.5, 0.895, subtitle, fontproperties=_pick_font(12), color="#334e68", ha="center")
+
 
     out_png.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(out_png, dpi=300, bbox_inches="tight", facecolor=bg_color)

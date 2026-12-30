@@ -58,7 +58,7 @@ year,transportation_mode,travel_from,travel_to,latitude_from,longitude_from,lati
 2025,flight,Helsinki,Berlin,60.1695,24.9354,52.52,13.405,2025_09,Europe
 2025,train,Berlin,Leipzig,52.52,13.405,51.3397,12.3731,2025_09,Europe
 2025,train,Leipzig,Frankfurt,51.3397,12.3731,50.1109,8.6821,2025_10,Europe
-2025,flight,Frankfurt,Osaka,50.1109,8.6821,8.5466,-83.4333,2025_10,Ocean
+2025,flight,Frankfurt,Osaka,50.1109,8.6821,34.6937,135.5023,2025_10,Ocean
 2025,train,Osaka,Fukuyama,34.6937,135.5023,34.4858,133.3622,2025_10,Asia
 2025,train,Fukuyama,Hiroshima,34.4858,133.3622,34.3853,132.4553,2025_10,Asia
 2025,train,Hiroshima,Uno Port,34.3853,132.4553,34.4939,133.9056,2025_10,Asia
