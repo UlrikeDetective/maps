@@ -1,7 +1,7 @@
 # see .env file for bash commands
 
 # Example CLI usage:
-# python /path/to/your/file \
+# python travelroutes_with_km.py \
 #   --csv /path/to/your/file.csv \
 #   --land-shapefile /path/to/your/file.shp \
 #   --year 2026 \
@@ -16,6 +16,7 @@ from pathlib import Path
 import geopandas as gpd
 import matplotlib.pyplot as plt
 from matplotlib.font_manager import FontProperties, fontManager
+import numpy as np
 import pandas as pd
 from pyproj import Geod
 
@@ -189,13 +190,14 @@ def render_png(
     offsets_override: dict[str, tuple[float, float, str, str]] | None = None,
     bg_color: str = "#dcebf2",
     land_color: str = "#f4efe6",
-    figsize: tuple[float, float] = (12, 8),
+    figsize: tuple[float, float] = (14, 7.5),
     show_route_km: bool = True,
+    world_extent: bool = False,
 ):
     fig, ax = plt.subplots(figsize=figsize)
     fig.patch.set_facecolor(bg_color)
     ax.set_facecolor(bg_color)
-    fig.subplots_adjust(left=0.02, right=0.98, top=0.90, bottom=0.03)
+    fig.subplots_adjust(left=0.02, right=0.98, top=0.86, bottom=0.03)
 
     if land_gdf is not None and not land_gdf.empty:
         land_gdf.plot(ax=ax, facecolor=land_color, edgecolor="#9aa5b1", linewidth=0.4, zorder=1)
@@ -240,8 +242,8 @@ def render_png(
 
         places[row["travel_from"]] = (lat1, lon1)
         places[row["travel_to"]] = (lat2, lon2)
-        all_lats.extend([lat1, lat2])
-        all_lons.extend([lon1, lon2])
+        all_lats.extend(lats)
+        all_lons.extend(lons)
 
     auto_off = _auto_offsets(places)
     overrides = offsets_override or {}
@@ -285,7 +287,7 @@ def render_png(
             "\n".join(summary_lines),
             transform=ax.transAxes,
             ha="left",
-            va="bottom",
+            va="top",
             fontsize=7.8,
             family="monospace",
             color="#102a43",
@@ -298,22 +300,34 @@ def render_png(
             zorder=7,
         )
 
-    # Use smaller vertical padding if the map is very wide (e.g., Europe + East Asia)
-    if all_lons and all_lats:
+    if world_extent:
+        ax.set_xlim(-180.0, 180.0)
+        ax.set_ylim(-60.0, 85.0)
+        ax.set_aspect("equal")
+    elif all_lons and all_lats:
         lon_span = max(all_lons) - min(all_lons)
         lat_span = max(all_lats) - min(all_lats)
         pad_x = max(lon_span * 0.06, 2.0)
-        pad_y = max(lat_span * 0.08, 2.0)
-        ax.set_xlim(min(all_lons) - pad_x, max(all_lons) + pad_x)
-        ax.set_ylim(min(all_lats) - pad_y, max(all_lats) + pad_y)
+        pad_y = max(lat_span * 0.10, 4.0)
 
-    ax.set_aspect("equal")
+        x_min = max(-180.0, min(all_lons) - pad_x)
+        x_max = min(180.0, max(all_lons) + pad_x)
+        y_min = max(-60.0, min(all_lats) - pad_y)
+        y_max = min(85.0, max(all_lats) + pad_y)
+
+        ax.set_xlim(x_min, x_max)
+        ax.set_ylim(y_min, y_max)
+
+        mean_lat = sum(all_lats) / len(all_lats)
+        aspect = max(np.cos(np.radians(mean_lat)), 0.45)
+        ax.set_aspect(aspect)
+    else:
+        ax.set_aspect("equal")
+
     ax.set_axis_off()
 
-    fig.subplots_adjust(left=0.02, right=0.98, top=0.86, bottom=0.03)
     fig.suptitle(title, fontproperties=_pick_font(24), color="#102a43", ha="center", y=0.985)
     fig.text(0.5, 0.895, subtitle, fontproperties=_pick_font(12), color="#334e68", ha="center")
-
 
     out_png.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(out_png, dpi=300, bbox_inches="tight", facecolor=bg_color)
@@ -329,6 +343,7 @@ def build_map(
     land_shapefile: str | Path | None = None,
     offsets_csv: str | Path | None = None,
     show_route_km: bool = True,
+    world_extent: bool = False,
 ):
     df = load_routes_csv(csv_source)
     filtered = filter_routes(df, year=year, transportation_mode=transportation_mode, travel=travel)
@@ -358,6 +373,7 @@ def build_map(
         land_gdf=load_land_gdf(land_shapefile),
         offsets_override=load_optional_offsets(offsets_csv),
         show_route_km=show_route_km,
+        world_extent=world_extent,
     )
     print(f"Saved PNG: {out_png}")
     return filtered, out_png
@@ -377,6 +393,11 @@ def main():
         action="store_true",
         help="Hide per-route km labels on the map (keeps total/mode summary box).",
     )
+    parser.add_argument(
+        "--world",
+        action="store_true",
+        help="Plot a full-globe frame (-180..180 lon, -60..85 lat) instead of fitting to routes.",
+    )
     args = parser.parse_args()
 
     build_map(
@@ -388,6 +409,7 @@ def main():
         land_shapefile=args.land_shapefile,
         offsets_csv=args.offsets_csv,
         show_route_km=not args.no_route_labels,
+        world_extent=args.world,
     )
 
 
