@@ -188,7 +188,7 @@ def render_png(
     subtitle: str,
     land_gdf=None,
     offsets_override: dict[str, tuple[float, float, str, str]] | None = None,
-    bg_color: str = "#dcebf2",
+    bg_color: str = "#c0e6e1",
     land_color: str = "#f4efe6",
     figsize: tuple[float, float] = (14, 7.5),
     show_route_km: bool = True,
