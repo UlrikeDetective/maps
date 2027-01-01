@@ -23,9 +23,10 @@ from pyproj import Geod
 geod = Geod(ellps="WGS84")
 
 MODE_STYLES = {
-    "flight": {"color": "#1d4ed8", "weight": 2.4, "linestyle": "-", "dash_array": None},
-    "train": {"color": "#15803d", "weight": 2.2, "linestyle": "-", "dash_array": None},
-    "bus": {"color": "#c2410c", "weight": 2.2, "linestyle": "--", "dash_array": "6, 6"},
+    "flight": {"color": "#ff8a00", "weight": 2.4, "linestyle": "-", "dash_array": None},
+    "train": {"color": "#0f766e", "weight": 2.2, "linestyle": "-", "dash_array": None},
+    "bus": {"color": "#9ed670", "weight": 2.2, "linestyle": "--", "dash_array": "6, 6"},
+    "boat": {"color": "#9ed670", "weight": 2.2, "linestyle": "--", "dash_array": "6, 6"},
 }
 
 
